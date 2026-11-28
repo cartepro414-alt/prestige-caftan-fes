@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta name="theme-color" content="#C59B38">
+  <meta name="theme-color" content="#D95D1E">
   <title>Prestige Caftan Fes — دار الأزياء المغربية الفاخرة | البيع بالجملة والتقسيط</title>
   <meta name="description" content="Prestige Caftan Fes — دار القفطان المغربي الملكي، التكشيطة الفاسية العصرية والتقليدية، والجلابة المغربية. البيع بالجملة والتقسيط مع الشحن السريع داخل المغرب وإلى جميع دول العالم.">
 
@@ -13,14 +13,15 @@
   <meta property="og:title" content="Prestige Caftan Fes — الأناقة المغربية الأصيلة">
   <meta property="og:description" content="قفطان مغربي ملكي • تكشيطة فاسية • جلابة • البيع بالجملة والتقسيط • شحن سريع داخل المغرب وإلى جميع دول العالم. فرعا فاس الجديد وطريق عين الشقف.">
   <meta property="og:image" content="https://cartepro414-alt.github.io/prestige-caftan-fes/logo-share.png">
+  <meta property="og:image:alt" content="Prestige Caftan Fes Logo">
   <meta property="og:site_name" content="Prestige Caftan Fes">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Prestige Caftan Fes — الأناقة المغربية الأصيلة">
   <meta name="twitter:description" content="دار القفطان والتكشيطة المغربية الفاخرة بفاس — البيع بالجملة والتقسيط والتوصيل الدولي.">
   <meta name="twitter:image" content="https://cartepro414-alt.github.io/prestige-caftan-fes/logo-share.png">
 
-  <!-- Bespoke Royal Gold 'PC' Crest Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FAF6EE' stroke='%23C59B38' stroke-width='3'/%3E%3Cpath d='M32 10l4 7 8-3-4 8H24l-4-8 8 3 4-7z' fill='%23C59B38'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='26' fill='%238F6717'%3EPC%3C/text%3E%3C/svg%3E">
+  <!-- Bespoke Royal Saffron & Gold 'PC' Crest Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFFDF9' stroke='%23D95D1E' stroke-width='3'/%3E%3Cpath d='M32 10l4 7 8-3-4 8H24l-4-8 8 3 4-7z' fill='%23D95D1E'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='26' fill='%23A63F0D'%3EPC%3C/text%3E%3C/svg%3E">
 
   <!-- Google Fonts: Cairo (Arabic RTL), Plus Jakarta Sans & Playfair Display (FR/EN LTR) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,63 +30,67 @@
 
   <style>
     /* =====================================================================
-       1. DESIGN TOKENS — 2026/2027 ROYAL IVORY & CHAMPAGNE GOLD (BUSINESS VIP)
-       Flat Luxury Glassmorphism UI — Only the central Logo Emblem is 3D.
+       1. DESIGN TOKENS — ROYAL SAFFRON ORANGE & WARM CHAMPAGNE GOLD (VIP)
+       Flat Luxury UI — Only the central 'PC' Crest uses 3D embossed relief.
        ===================================================================== */
     :root {
-      --bg-top: #FAF6EE;
-      --bg-bot: #EFE7D8;
-      --glass-card: rgba(255, 255, 255, 0.88);
-      --glass-soft: rgba(252, 249, 242, 0.86);
-      --glass-pill: rgba(255, 255, 255, 0.72);
-      --gold-hi: #F3DD9F;
+      --bg-top: #FFFDF9;
+      --bg-bot: #F7EFE2;
+      --glass-card: #FFFFFF;
+      --glass-soft: #FDF8F0;
+      --glass-pill: #F7EFE2;
+      --accent-hi: #FF9E44;
+      --accent: #D95D1E;
+      --accent-dk: #A63F0D;
       --gold: #C59B38;
-      --gold-dk: #8F6717;
-      --gold-grad: linear-gradient(135deg, #F3DD9F 0%, #C59B38 52%, #8F6717 100%);
-      --gold-bdr: rgba(197, 155, 56, 0.32);
-      --gold-bdr-hi: rgba(197, 155, 56, 0.62);
-      --gold-tint: rgba(197, 155, 56, 0.09);
-      --txt-main: #231B12;
-      --txt-sub: #6B5A47;
-      --txt-mut: #8D7B68;
-      --shd-card: 0 18px 40px -16px rgba(35, 27, 18, 0.11), 0 1px 2px rgba(197, 155, 56, 0.08);
-      --shd-gold: 0 12px 26px -6px rgba(197, 155, 56, 0.44);
+      --gold-hi: #F3DD9F;
+      --accent-grad: linear-gradient(135deg, #F58529 0%, #D95D1E 54%, #A63F0D 100%);
+      --accent-bdr: rgba(217, 93, 30, 0.24);
+      --accent-bdr-hi: rgba(217, 93, 30, 0.56);
+      --accent-tint: rgba(217, 93, 30, 0.08);
+      --txt-main: #231912;
+      --txt-sub: #5E4B3B;
+      --txt-mut: #85705D;
+      --shd-card: 0 14px 32px -14px rgba(35, 25, 18, 0.11), 0 1px 2px rgba(217, 93, 30, 0.06);
+      --shd-accent: 0 12px 24px -6px rgba(217, 93, 30, 0.38);
       --open-bg: rgba(21, 128, 61, 0.11);
       --open-fg: #15803D;
       --closed-bg: rgba(154, 52, 18, 0.11);
       --closed-fg: #9A3412;
-      --dock-bg: rgba(35, 27, 18, 0.94);
-      --radius-xl: 28px;
+      --dock-bg: rgba(35, 25, 18, 0.96);
+      --radius-xl: 26px;
       --radius-lg: 20px;
       --radius-md: 15px;
     }
 
-    /* Dark Mode: Deep Obsidian & Glowing Champagne Gold */
+    /* Dark Mode: Deep Espresso & Vibrant Saffron Gold */
     body.theme-dark {
-      --bg-top: #110E0B;
-      --bg-bot: #1B1510;
-      --glass-card: rgba(27, 21, 16, 0.90);
-      --glass-soft: rgba(35, 28, 21, 0.84);
-      --glass-pill: rgba(42, 33, 24, 0.78);
+      --bg-top: #140F0B;
+      --bg-bot: #1F1711;
+      --glass-card: #221913;
+      --glass-soft: #2B2018;
+      --glass-pill: #2F231A;
+      --accent-hi: #FFAC5C;
+      --accent: #E86A24;
+      --accent-dk: #FF9E44;
+      --gold: #E4BD62;
       --gold-hi: #FFF0C2;
-      --gold: #EAD08B;
-      --gold-dk: #EAD08B;
-      --gold-bdr: rgba(234, 208, 139, 0.24);
-      --gold-bdr-hi: rgba(234, 208, 139, 0.54);
-      --gold-tint: rgba(234, 208, 139, 0.10);
+      --accent-bdr: rgba(232, 106, 36, 0.26);
+      --accent-bdr-hi: rgba(245, 133, 41, 0.58);
+      --accent-tint: rgba(232, 106, 36, 0.12);
       --txt-main: #FAF6EE;
-      --txt-sub: #D6C8B6;
-      --txt-mut: #A39481;
-      --shd-card: 0 22px 46px -14px rgba(0, 0, 0, 0.72);
+      --txt-sub: #D8C9B7;
+      --txt-mut: #A59582;
+      --shd-card: 0 20px 44px -14px rgba(0, 0, 0, 0.72);
       --open-bg: rgba(34, 197, 94, 0.16);
       --open-fg: #4ADE80;
       --closed-bg: rgba(251, 146, 60, 0.16);
       --closed-fg: #FDBA74;
-      --dock-bg: rgba(17, 14, 11, 0.96);
+      --dock-bg: rgba(18, 13, 10, 0.97);
     }
 
     /* =====================================================================
-       2. GLOBAL BASE & MOROCCAN FASSI ZELLIGE AMBIENT BACKDROP
+       2. GLOBAL BASE & SUBTLE MOROCCAN ZELLIGE BACKDROP
        ===================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -101,15 +106,13 @@
       font-family: "Cairo", system-ui, -apple-system, sans-serif;
       background-color: var(--bg-top);
       background-image:
-        radial-gradient(circle at 86% 4%, rgba(243, 221, 159, 0.30), transparent 42%),
-        radial-gradient(circle at 12% 38%, rgba(197, 155, 56, 0.13), transparent 46%),
-        radial-gradient(circle at 50% 96%, rgba(243, 221, 159, 0.16), transparent 44%),
-        url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C59B38' stroke-width='.55' stroke-opacity='.13'%3E%3Cpath d='M42 0L84 42L42 84L0 42Z'/%3E%3Cpath d='M42 14L70 42L42 70L14 42Z'/%3E%3Cpath d='M21 21H63V63H21Z' stroke-opacity='.07'/%3E%3Ccircle cx='42' cy='42' r='8'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(circle at 86% 4%, rgba(245, 133, 41, 0.16), transparent 42%),
+        radial-gradient(circle at 12% 38%, rgba(197, 155, 56, 0.12), transparent 46%),
+        url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D95D1E' stroke-width='.5' stroke-opacity='.09'%3E%3Cpath d='M42 0L84 42L42 84L0 42Z'/%3E%3Cpath d='M42 14L70 42L42 70L14 42Z'/%3E%3Ccircle cx='42' cy='42' r='7'/%3E%3C/g%3E%3C/svg%3E"),
         linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
-      background-size: 100% 100%, 100% 100%, 100% 100%, 84px 84px, 100% 100%;
-      background-attachment: fixed;
+      background-size: 100% 100%, 100% 100%, 84px 84px, 100% 100%;
       overflow-x: hidden;
-      transition: background-color 0.28s ease, color 0.28s ease;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
     html[dir="ltr"] body {
       font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
@@ -120,7 +123,7 @@
     a { color: inherit; text-decoration: none; }
     button { font-family: inherit; }
 
-    /* Mobile-First Centered App Container */
+    /* Mobile-First Centered App Shell */
     .app-shell {
       width: 100%;
       max-width: 486px;
@@ -129,31 +132,28 @@
       position: relative;
     }
     @media (min-width: 540px) {
-      body { padding: 20px 0 36px; }
+      body { padding: 18px 0 36px; }
       .app-shell {
-        border-radius: 34px;
-        background: linear-gradient(180deg, rgba(255, 253, 248, 0.42), rgba(239, 231, 216, 0.18));
-        border: 1px solid var(--gold-bdr);
-        box-shadow: 0 32px 84px -22px rgba(35, 27, 18, 0.16);
-        padding: 16px 16px 110px;
+        border-radius: 32px;
+        background: linear-gradient(180deg, rgba(255, 253, 249, 0.65), rgba(247, 239, 226, 0.35));
+        border: 1px solid var(--accent-bdr);
+        box-shadow: 0 28px 76px -22px rgba(35, 25, 18, 0.14);
+        padding: 16px 16px 108px;
       }
       body.theme-dark .app-shell {
-        background: linear-gradient(180deg, rgba(27, 21, 16, 0.56), rgba(17, 14, 11, 0.36));
-        box-shadow: 0 32px 88px -22px rgba(0, 0, 0, 0.85);
+        background: linear-gradient(180deg, rgba(34, 25, 19, 0.72), rgba(20, 15, 11, 0.45));
+        box-shadow: 0 30px 80px -22px rgba(0, 0, 0, 0.82);
       }
     }
 
-    /* Elevated Glassmorphic Surface */
-    .glass-card {
+    .surface-card {
       background: var(--glass-card);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
       box-shadow: var(--shd-card);
     }
 
     /* =====================================================================
-       3. STICKY GLASS TOP UTILITY BAR
+       3. STICKY TOP UTILITY BAR
        ===================================================================== */
     .topbar {
       position: sticky;
@@ -166,6 +166,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
     }
     .tb-brand {
       display: flex;
@@ -178,7 +180,7 @@
       height: 32px;
       border-radius: 50%;
       background: var(--bg-top);
-      border: 1px solid var(--gold-bdr-hi);
+      border: 1px solid var(--accent-bdr-hi);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -201,14 +203,14 @@
       width: 34px;
       height: 34px;
       border-radius: 12px;
-      border: 1px solid var(--gold-bdr);
-      background: var(--gold-tint);
-      color: var(--gold-dk);
+      border: 1px solid var(--accent-bdr);
+      background: var(--accent-tint);
+      color: var(--accent-dk);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      transition: transform 0.18s ease, background-color 0.2s ease;
+      transition: transform 0.16s ease, background-color 0.2s ease;
     }
     .icon-btn:active { transform: scale(0.94); }
     .icon-btn svg { width: 16px; height: 16px; display: block; }
@@ -217,7 +219,7 @@
       display: inline-flex;
       align-items: center;
       background: var(--glass-pill);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
       border-radius: 999px;
       padding: 2px;
       direction: ltr;
@@ -234,13 +236,13 @@
       transition: all 0.2s ease;
     }
     .lang-btn.active {
-      background: var(--gold-grad);
+      background: var(--accent-grad);
       color: #FFFFFF;
-      box-shadow: 0 3px 10px rgba(197, 155, 56, 0.35);
+      box-shadow: 0 3px 10px rgba(217, 93, 30, 0.34);
     }
 
     /* =====================================================================
-       4. HERO CARD — CLEAN ROYAL COVER + 3D METALLIC GOLD LOGO (ONLY 3D)
+       4. HERO CARD — CLEAN COVER + 3D EMBOSSED METALLIC 'PC' CREST LOGO
        ===================================================================== */
     .hero-card {
       border-radius: var(--radius-xl);
@@ -248,17 +250,17 @@
       margin-bottom: 14px;
     }
 
-    /* Clean Haute Couture Cover Banner (~145px, Zero Clutter / Zero Red) */
+    /* Clean Saffron & Gold Moroccan Arch Cover (Zero Clutter) */
     .cover-banner {
-      height: 148px;
+      height: 146px;
       position: relative;
       overflow: hidden;
-      background-color: #241A10;
+      background-color: #2B1A0E;
       background-image:
-        radial-gradient(ellipse at 50% 112%, rgba(243, 221, 159, 0.42) 0%, transparent 62%),
-        radial-gradient(circle at 16% 18%, rgba(197, 155, 56, 0.28) 0%, transparent 46%),
-        radial-gradient(circle at 84% 22%, rgba(243, 221, 159, 0.24) 0%, transparent 46%),
-        linear-gradient(135deg, #1B130B 0%, #443118 48%, #21170E 100%);
+        radial-gradient(ellipse at 50% 115%, rgba(245, 133, 41, 0.45) 0%, transparent 64%),
+        radial-gradient(circle at 16% 18%, rgba(243, 221, 159, 0.26) 0%, transparent 46%),
+        radial-gradient(circle at 84% 22%, rgba(217, 93, 30, 0.28) 0%, transparent 48%),
+        linear-gradient(135deg, #21140B 0%, #522911 50%, #24160C 100%);
     }
     .cover-img {
       position: absolute;
@@ -267,7 +269,7 @@
       height: 100%;
       object-fit: cover;
       opacity: 0;
-      transition: opacity 0.4s ease;
+      transition: opacity 0.35s ease;
     }
     .cover-img.loaded { opacity: 1; }
     .cover-svg {
@@ -280,7 +282,7 @@
     .cover-vignette {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(17, 13, 8, 0.10) 0%, rgba(17, 13, 8, 0.46) 100%);
+      background: linear-gradient(180deg, rgba(20, 12, 7, 0.08) 0%, rgba(20, 12, 7, 0.42) 100%);
       pointer-events: none;
     }
 
@@ -290,7 +292,7 @@
       position: relative;
     }
 
-    /* Overlapping 112px Circular 3D Metallic Gold Logo Ring (ONLY 3D Element) */
+    /* Overlapping 112px 3D Embossed Metallic Relief 'PC' Crest (Only 3D Look) */
     .logo-3d-ring {
       width: 112px;
       height: 112px;
@@ -299,19 +301,19 @@
       padding: 4px;
       position: relative;
       z-index: 10;
-      background: linear-gradient(145deg, #FFF5D4 0%, #DBAF50 38%, #8A6112 74%, #F3DD9F 100%);
+      background: linear-gradient(145deg, #FFF3D1 0%, #F58529 38%, #9A3B0C 74%, #F3DD9F 100%);
       box-shadow:
-        0 18px 34px -8px rgba(35, 27, 18, 0.36),
-        0 6px 14px -4px rgba(143, 103, 23, 0.45),
+        0 18px 34px -8px rgba(35, 25, 18, 0.34),
+        0 6px 14px -4px rgba(217, 93, 30, 0.42),
         inset 0 2px 3px rgba(255, 251, 235, 0.92),
-        inset 0 -2px 4px rgba(92, 62, 10, 0.62);
+        inset 0 -2px 4px rgba(102, 38, 7, 0.62);
     }
     .logo-3d-inner {
       width: 100%;
       height: 100%;
       border-radius: 50%;
       padding: 2px;
-      background: linear-gradient(145deg, #E8C778, #9A701C);
+      background: linear-gradient(145deg, #F58529, #A63F0D);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -321,16 +323,15 @@
       width: 100%;
       height: 100%;
       border-radius: 50%;
-      background: radial-gradient(circle at 34% 26%, #FFFFFF 0%, #FAF5E8 58%, #ECE0C9 100%);
-      box-shadow: inset 0 4px 10px rgba(143, 103, 23, 0.22);
+      background: radial-gradient(circle at 34% 26%, #FFFFFF 0%, #FFF9F0 60%, #F3E4CE 100%);
+      box-shadow: inset 0 4px 10px rgba(217, 93, 30, 0.20);
       display: flex;
       align-items: center;
       justify-content: center;
       overflow: hidden;
-      position: relative;
     }
     body.theme-dark .logo-3d-core {
-      background: radial-gradient(circle at 34% 26%, #2C2217 0%, #19130C 62%, #0F0B07 100%);
+      background: radial-gradient(circle at 34% 26%, #2F2116 0%, #1B130D 64%, #110B07 100%);
       box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.72);
     }
     .logo-custom-img {
@@ -365,24 +366,24 @@
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: var(--gold-grad);
+      background: var(--accent-grad);
       color: #FFFFFF;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      box-shadow: 0 4px 10px rgba(197, 155, 56, 0.35);
+      box-shadow: 0 4px 10px rgba(217, 93, 30, 0.34);
     }
     .verified-badge svg { width: 12px; height: 12px; }
     .brand-tagline {
       margin: 6px 0 14px;
       font-size: 13px;
       font-weight: 700;
-      color: var(--gold-dk);
+      color: var(--accent-dk);
       line-height: 1.5;
     }
 
-    /* Timeless 3-Item Trust Strip (Zero Follower Numbers) */
+    /* 3-Item Trust Strip (No Hardcoded Follower Numbers) */
     .trust-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -390,7 +391,7 @@
       padding: 10px 6px;
       border-radius: 18px;
       background: var(--glass-soft);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
       margin-bottom: 16px;
     }
     .trust-item {
@@ -402,13 +403,10 @@
       gap: 3px;
     }
     .trust-item:nth-child(2) {
-      border-inline-start: 1px solid var(--gold-bdr);
-      border-inline-end: 1px solid var(--gold-bdr);
+      border-inline-start: 1px solid var(--accent-bdr);
+      border-inline-end: 1px solid var(--accent-bdr);
     }
-    .trust-ic {
-      font-size: 15px;
-      line-height: 1;
-    }
+    .trust-ic { font-size: 15px; line-height: 1; }
     .trust-lbl {
       font-size: 11px;
       font-weight: 800;
@@ -416,7 +414,7 @@
       line-height: 1.25;
     }
 
-    /* Primary Action Buttons (Animated Sheen vCard + 3-Button Row) */
+    /* Primary Action Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -429,38 +427,21 @@
       font-weight: 800;
       border: none;
       cursor: pointer;
-      transition: transform 0.18s ease, filter 0.18s ease;
+      transition: transform 0.16s ease, filter 0.18s ease;
     }
     .btn:active { transform: scale(0.975); }
     .btn svg { width: 17px; height: 17px; flex-shrink: 0; }
 
-    .btn-gold {
+    .btn-primary {
       width: 100%;
       min-height: 50px;
-      background: var(--gold-grad);
+      background: var(--accent-grad);
       color: #FFFFFF;
-      box-shadow: var(--shd-gold);
-      position: relative;
-      overflow: hidden;
+      box-shadow: var(--shd-accent);
       margin-bottom: 10px;
       font-size: 14px;
     }
-    .btn-gold::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: -130%;
-      width: 60%;
-      height: 100%;
-      background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.55), transparent);
-      transform: skewX(-22deg);
-      animation: goldSheen 3.6s infinite ease-in-out;
-      pointer-events: none;
-    }
-    @keyframes goldSheen {
-      0%, 48% { transform: translateX(0) skewX(-22deg); }
-      78%, 100% { transform: translateX(460%) skewX(-22deg); }
-    }
+    .btn-primary:hover { filter: brightness(1.04); }
 
     .action-3row {
       display: grid;
@@ -469,31 +450,32 @@
       margin-bottom: 12px;
     }
     .btn-wa {
-      background: linear-gradient(135deg, #198754, #11633C);
-      color: #FFFFFF;
+      background: #25D366;
+      color: #092012;
       font-size: 12.2px;
       padding: 10px 8px;
+      box-shadow: 0 8px 18px -6px rgba(37, 211, 102, 0.36);
     }
     .btn-call {
-      background: #231B12;
-      color: #FAF6EE;
-      border: 1px solid var(--gold);
+      background: #231912;
+      color: #FFFDF9;
+      border: 1px solid var(--accent-hi);
       font-size: 12.2px;
       padding: 10px 8px;
     }
     body.theme-dark .btn-call {
-      background: #2C2318;
-      color: #FFF3D1;
+      background: #2F2218;
+      color: #FFF3E0;
     }
     .btn-share {
       background: var(--glass-soft);
       color: var(--txt-main);
-      border: 1px solid var(--gold-bdr-hi);
+      border: 1px solid var(--accent-bdr-hi);
       font-size: 12.2px;
       padding: 10px 8px;
     }
 
-    /* Sleek 2026 Luxury Glass Social Pills (Zero Follower Numbers) */
+    /* Clean Non-Overlapping Social Cards (Zero Follower Counts) */
     .social-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -503,58 +485,70 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 11px 12px;
+      padding: 11px 11px;
       border-radius: 17px;
       background: var(--glass-soft);
-      border: 1px solid var(--gold-bdr);
-      transition: border-color 0.2s ease, transform 0.18s ease;
+      border: 1px solid var(--accent-bdr);
+      transition: border-color 0.2s ease, transform 0.16s ease;
       text-align: start;
+      min-width: 0;
     }
-    .social-pill:hover { border-color: var(--gold); }
+    .social-pill:hover { border-color: var(--accent); }
     .social-pill:active { transform: scale(0.98); }
     .soc-icon-box {
       width: 38px;
       height: 38px;
       border-radius: 12px;
-      background: linear-gradient(145deg, #2A2015, #17110B);
-      border: 1px solid var(--gold-hi);
-      color: var(--gold-hi);
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      box-shadow: 0 6px 14px -4px rgba(0, 0, 0, 0.24);
     }
-    .soc-icon-box svg { width: 18px; height: 18px; }
+    .soc-icon-box.ig {
+      background: linear-gradient(135deg, #F58529 0%, #DD2A7B 55%, #8134AF 100%);
+      color: #FFFFFF;
+    }
+    .soc-icon-box.tt {
+      background: #111111;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+    }
+    .soc-icon-box svg { width: 18px; height: 18px; display: block; }
     .soc-info {
+      flex: 1;
       min-width: 0;
       line-height: 1.25;
     }
     .soc-platform {
-      font-size: 12.8px;
+      font-size: 12.5px;
       font-weight: 900;
       color: var(--txt-main);
       display: block;
     }
     .soc-handle {
-      font-size: 10.2px;
+      font-size: 10px;
       font-weight: 700;
-      color: var(--gold-dk);
+      color: var(--accent-dk);
       display: block;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      margin-top: 1px;
+      margin-top: 2px;
     }
     .soc-sub {
-      font-size: 10.2px;
+      font-size: 10px;
       font-weight: 600;
       color: var(--txt-mut);
       display: block;
       margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     /* =====================================================================
-       5. INTERACTIVE 2026 SEGMENTED APP TABS
+       5. INTERACTIVE 3-TAB NAVIGATION
        ===================================================================== */
     .tab-bar {
       display: grid;
@@ -570,7 +564,7 @@
       color: var(--txt-sub);
       border-radius: 15px;
       padding: 10px 6px;
-      font-size: 11.6px;
+      font-size: 11.5px;
       font-weight: 800;
       display: flex;
       flex-direction: column;
@@ -578,32 +572,31 @@
       justify-content: center;
       gap: 3px;
       cursor: pointer;
-      transition: all 0.22s ease;
+      transition: all 0.2s ease;
     }
     .tab-btn .t-ic { font-size: 16px; line-height: 1; }
     .tab-btn.active {
       background: var(--bg-top);
-      color: var(--gold-dk);
-      border-color: var(--gold-bdr-hi);
-      box-shadow: 0 6px 16px -4px rgba(35, 27, 18, 0.12);
+      color: var(--accent-dk);
+      border-color: var(--accent-bdr-hi);
+      box-shadow: 0 6px 16px -4px rgba(35, 25, 18, 0.12);
     }
     body.theme-dark .tab-btn.active {
-      background: #282017;
-      color: var(--gold-hi);
+      background: #2E2118;
+      color: var(--accent-hi);
       box-shadow: 0 6px 18px -4px rgba(0, 0, 0, 0.6);
     }
 
     .tab-panel { display: none; }
     .tab-panel.active {
       display: block;
-      animation: panelIn 0.26s ease-out;
+      animation: panelFade 0.22s ease-out;
     }
-    @keyframes panelIn {
-      from { opacity: 0; transform: translateY(7px); }
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(5px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Section Card Wrapper */
     .sec-card {
       border-radius: var(--radius-xl);
       padding: 18px 16px;
@@ -616,7 +609,7 @@
       gap: 8px;
       padding-bottom: 11px;
       margin-bottom: 13px;
-      border-bottom: 1px solid var(--gold-bdr);
+      border-bottom: 1px solid var(--accent-bdr);
     }
     .sec-title {
       margin: 0;
@@ -629,18 +622,18 @@
     .sec-diamond {
       width: 8px;
       height: 8px;
-      background: var(--gold-grad);
+      background: var(--accent-grad);
       transform: rotate(45deg);
       flex-shrink: 0;
     }
     .sec-sub {
       font-size: 11px;
       font-weight: 800;
-      color: var(--gold-dk);
+      color: var(--accent-dk);
     }
 
     /* =====================================================================
-       6. TAB 1 — BIO, QUOTE, QUALITY GUARANTEES & 5 COLLECTION CARDS
+       6. TAB 1 — COLLECTIONS & SERVICES
        ===================================================================== */
     .bio-text {
       margin: 0 0 14px;
@@ -648,12 +641,11 @@
       line-height: 1.85;
       color: var(--txt-sub);
     }
-
     .quote-card {
       padding: 13px 15px;
       border-radius: 17px;
-      background: linear-gradient(135deg, rgba(197, 155, 56, 0.13), rgba(197, 155, 56, 0.03));
-      border: 1px solid var(--gold-bdr-hi);
+      background: linear-gradient(135deg, rgba(217, 93, 30, 0.11), rgba(197, 155, 56, 0.06));
+      border: 1px solid var(--accent-bdr-hi);
       margin-bottom: 15px;
       text-align: center;
     }
@@ -666,12 +658,11 @@
       color: var(--txt-main);
     }
 
-    /* Quality Guarantee 4-Badge Block */
     .guar-title {
       margin: 0 0 9px;
       font-size: 12.5px;
       font-weight: 900;
-      color: var(--gold-dk);
+      color: var(--accent-dk);
       display: flex;
       align-items: center;
       gap: 6px;
@@ -689,7 +680,7 @@
       padding: 10px;
       border-radius: 14px;
       background: var(--glass-soft);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
       font-size: 11.4px;
       font-weight: 800;
       color: var(--txt-main);
@@ -699,9 +690,9 @@
       width: 22px;
       height: 22px;
       border-radius: 50%;
-      background: var(--gold-tint);
-      border: 1px solid var(--gold-bdr-hi);
-      color: var(--gold-dk);
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-bdr-hi);
+      color: var(--accent-dk);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -710,7 +701,6 @@
       flex-shrink: 0;
     }
 
-    /* 5 Collection Cards */
     .col-list {
       display: flex;
       flex-direction: column;
@@ -720,7 +710,7 @@
       padding: 14px;
       border-radius: 18px;
       background: var(--glass-soft);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
     }
     .col-top {
       display: flex;
@@ -733,7 +723,7 @@
       height: 40px;
       border-radius: 13px;
       background: var(--bg-top);
-      border: 1px solid var(--gold-bdr-hi);
+      border: 1px solid var(--accent-bdr-hi);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -749,7 +739,7 @@
     .col-tag {
       font-size: 10.6px;
       font-weight: 700;
-      color: var(--gold-dk);
+      color: var(--accent-dk);
       display: block;
       margin-top: 1px;
     }
@@ -764,8 +754,8 @@
       padding: 9px 12px;
       border-radius: 12px;
       background: var(--bg-top);
-      border: 1px solid var(--gold-bdr-hi);
-      color: var(--gold-dk);
+      border: 1px solid var(--accent-bdr-hi);
+      color: var(--accent-dk);
       font-size: 12px;
       font-weight: 800;
       display: inline-flex;
@@ -776,10 +766,10 @@
       transition: background-color 0.2s ease, transform 0.16s ease;
     }
     .col-cta:active { transform: scale(0.98); }
-    .col-cta:hover { background: var(--gold-tint); }
+    .col-cta:hover { background: var(--accent-tint); }
 
     /* =====================================================================
-       7. TAB 2 — 2 BOUTIQUES IN FES + LIVE STATUS + 5★ REVIEWS BANNER
+       7. TAB 2 — TWO FES BRANCHES + LIVE STATUS + 5★ GOOGLE REVIEWS
        ===================================================================== */
     .branch-list {
       display: flex;
@@ -790,7 +780,7 @@
       padding: 15px;
       border-radius: 19px;
       background: var(--glass-soft);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
     }
     .br-head {
       display: flex;
@@ -820,11 +810,6 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      animation: pulseLive 1.8s infinite ease-in-out;
-    }
-    @keyframes pulseLive {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(1.25); }
     }
     .br-addr {
       margin: 0 0 9px;
@@ -837,7 +822,7 @@
       padding: 9px 11px;
       border-radius: 12px;
       background: var(--bg-top);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
       font-size: 11.5px;
       line-height: 1.68;
       color: var(--txt-mut);
@@ -854,7 +839,7 @@
       font-size: 11.4px;
       font-weight: 800;
       text-align: center;
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
       background: var(--bg-top);
       color: var(--txt-main);
       display: inline-flex;
@@ -864,25 +849,24 @@
       transition: transform 0.16s ease, border-color 0.2s ease;
     }
     .br-btn:active { transform: scale(0.96); }
-    .br-btn.gold {
-      background: var(--gold-grad);
+    .br-btn.accent {
+      background: var(--accent-grad);
       color: #FFFFFF;
       border: none;
     }
 
-    /* Dedicated 5★ Google Reviews Luxury Banner */
     .rev-banner {
       margin-top: 14px;
       padding: 18px 16px;
       border-radius: 22px;
       text-align: center;
-      background: linear-gradient(145deg, #231A10, #3A2A16 55%, #1A130B);
-      border: 1.5px solid var(--gold-hi);
-      color: #FAF6EE;
-      box-shadow: 0 16px 36px -10px rgba(35, 27, 18, 0.36);
+      background: linear-gradient(145deg, #24160C, #47240E 58%, #1A1009);
+      border: 1.5px solid var(--accent-hi);
+      color: #FFFDF9;
+      box-shadow: 0 16px 34px -10px rgba(35, 25, 18, 0.34);
     }
     .rev-stars {
-      color: #F5C451;
+      color: #FFB84D;
       font-size: 18px;
       letter-spacing: 3px;
       margin-bottom: 4px;
@@ -891,13 +875,13 @@
       margin: 0 0 5px;
       font-size: 15px;
       font-weight: 900;
-      color: #FFF3D1;
+      color: #FFF3E0;
     }
     .rev-banner p {
       margin: 0 0 13px;
       font-size: 12px;
       line-height: 1.65;
-      color: #DDD0BC;
+      color: #E3D3BE;
     }
     .rev-grid {
       display: grid;
@@ -907,7 +891,7 @@
     .rev-btn {
       padding: 10px 8px;
       border-radius: 12px;
-      background: var(--gold-grad);
+      background: var(--accent-grad);
       color: #FFFFFF;
       font-size: 11.4px;
       font-weight: 800;
@@ -916,7 +900,7 @@
     }
 
     /* =====================================================================
-       8. TAB 3 — ORDERING STEPS & WORLDWIDE SHIPPING
+       8. TAB 3 — ORDERS & WORLDWIDE SHIPPING
        ===================================================================== */
     .step-list {
       display: flex;
@@ -931,13 +915,13 @@
       padding: 12px;
       border-radius: 16px;
       background: var(--glass-soft);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
     }
     .step-num {
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      background: var(--gold-grad);
+      background: var(--accent-grad);
       color: #FFFFFF;
       font-size: 13px;
       font-weight: 900;
@@ -946,17 +930,8 @@
       justify-content: center;
       flex-shrink: 0;
     }
-    .step-item h3 {
-      margin: 0 0 3px;
-      font-size: 13px;
-      font-weight: 900;
-    }
-    .step-item p {
-      margin: 0;
-      font-size: 11.8px;
-      line-height: 1.6;
-      color: var(--txt-sub);
-    }
+    .step-item h3 { margin: 0 0 3px; font-size: 13px; font-weight: 900; }
+    .step-item p { margin: 0; font-size: 11.8px; line-height: 1.6; color: var(--txt-sub); }
 
     .cov-grid {
       display: grid;
@@ -968,7 +943,7 @@
       padding: 13px 10px;
       border-radius: 16px;
       background: var(--glass-soft);
-      border: 1px solid var(--gold-bdr);
+      border: 1px solid var(--accent-bdr);
       text-align: center;
     }
     .cov-ic { font-size: 23px; line-height: 1; margin-bottom: 6px; }
@@ -981,15 +956,14 @@
       gap: 9px;
       padding: 12px;
       border-radius: 15px;
-      background: var(--gold-tint);
-      border: 1px solid var(--gold-bdr-hi);
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-bdr-hi);
       margin-bottom: 14px;
       font-size: 12px;
       font-weight: 700;
       line-height: 1.6;
     }
 
-    /* Footer */
     .footer {
       text-align: center;
       padding: 6px 8px 10px;
@@ -997,10 +971,7 @@
       font-weight: 600;
       color: var(--txt-mut);
     }
-    .footer a {
-      color: var(--gold-dk);
-      font-weight: 800;
-    }
+    .footer a { color: var(--accent-dk); font-weight: 800; }
 
     /* =====================================================================
        9. STICKY FLOATING MOBILE BOTTOM DOCK
@@ -1014,15 +985,15 @@
       width: calc(100% - 24px);
       max-width: 462px;
       background: var(--dock-bg);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1.5px solid var(--gold-hi);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.5px solid var(--accent-hi);
       border-radius: 999px;
       padding: 6px;
       display: flex;
       align-items: center;
       gap: 5px;
-      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.44);
     }
     .dk-btn {
       flex: 1;
@@ -1042,9 +1013,9 @@
     .dk-btn:active { transform: scale(0.95); }
     .dk-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
     .dk-call { background: rgba(255, 255, 255, 0.12); color: #FFFFFF; }
-    .dk-wa { background: #146C43; color: #FFFFFF; }
-    .dk-map { background: rgba(243, 221, 159, 0.18); color: #FAF0D7; }
-    .dk-save { background: var(--gold-grad); color: #FFFFFF; }
+    .dk-wa { background: #25D366; color: #092012; }
+    .dk-map { background: rgba(255, 172, 92, 0.20); color: #FFF3E0; }
+    .dk-save { background: var(--accent-grad); color: #FFFFFF; }
 
     /* =====================================================================
        10. MODALS & TOAST NOTIFICATION
@@ -1053,9 +1024,9 @@
       position: fixed;
       inset: 0;
       z-index: 120;
-      background: rgba(17, 14, 11, 0.78);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
+      background: rgba(20, 14, 10, 0.78);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -1068,10 +1039,10 @@
       border-radius: 26px;
       padding: 22px 18px;
       background: var(--bg-top);
-      border: 1.5px solid var(--gold-hi);
+      border: 1.5px solid var(--accent-hi);
       color: var(--txt-main);
       position: relative;
-      box-shadow: 0 26px 56px rgba(0, 0, 0, 0.48);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.46);
     }
     .modal-close {
       position: absolute;
@@ -1080,8 +1051,8 @@
       width: 32px;
       height: 32px;
       border-radius: 50%;
-      border: 1px solid var(--gold-bdr);
-      background: var(--gold-tint);
+      border: 1px solid var(--accent-bdr);
+      background: var(--accent-tint);
       color: var(--txt-main);
       font-weight: 900;
       cursor: pointer;
@@ -1091,7 +1062,7 @@
       padding-inline-end: 36px;
       font-size: 16.5px;
       font-weight: 900;
-      color: var(--gold-dk);
+      color: var(--accent-dk);
     }
     .modal-sub {
       margin: 0 0 16px;
@@ -1114,13 +1085,13 @@
       font-size: 13.5px;
       font-weight: 600;
       background: var(--glass-card);
-      border: 1.2px solid var(--gold-bdr-hi);
+      border: 1.2px solid var(--accent-bdr-hi);
       color: var(--txt-main);
       outline: none;
     }
     .field-in:focus {
-      border-color: var(--gold);
-      box-shadow: 0 0 0 3px rgba(197, 155, 56, 0.18);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(217, 93, 30, 0.16);
     }
 
     .qr-frame {
@@ -1128,7 +1099,7 @@
       padding: 14px;
       border-radius: 18px;
       background: #FFFFFF;
-      border: 2px solid var(--gold-hi);
+      border: 2px solid var(--accent-hi);
       margin-bottom: 14px;
     }
     .qr-acts {
@@ -1142,17 +1113,17 @@
       bottom: 88px;
       left: 50%;
       transform: translateX(-50%) translateY(16px);
-      background: #231B12;
-      color: #FAF6EE;
-      border: 1px solid var(--gold-hi);
+      background: #231912;
+      color: #FFFDF9;
+      border: 1px solid var(--accent-hi);
       padding: 10px 20px;
       border-radius: 999px;
       font-size: 12.4px;
       font-weight: 800;
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.44);
       opacity: 0;
       pointer-events: none;
-      transition: all 0.24s ease;
+      transition: all 0.22s ease;
       z-index: 160;
       max-width: 92vw;
       white-space: nowrap;
@@ -1176,21 +1147,20 @@
 
 <div class="app-shell">
   <!-- =================================================================
-       1. STICKY GLASS TOP BAR
+       1. STICKY TOP BAR
        ================================================================= -->
-  <header class="topbar glass-card">
+  <header class="topbar surface-card">
     <div class="tb-brand">
       <div class="tb-crest">
         <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M32 10l4 7 8-3-4 8H24l-4-8 8 3 4-7z" fill="#C59B38"/>
-          <text x="32" y="47" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="25" fill="#8F6717">PC</text>
+          <path d="M32 10l4 7 8-3-4 8H24l-4-8 8 3 4-7z" fill="#D95D1E"/>
+          <text x="32" y="47" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="25" fill="#A63F0D">PC</text>
         </svg>
       </div>
       <span id="topBrandName" class="tb-name">Prestige Caftan Fes</span>
     </div>
 
     <div class="tb-acts">
-      <!-- Theme Switcher (Sun / Moon) -->
       <button type="button" class="icon-btn" onclick="toggleTheme()" aria-label="Theme" title="Theme">
         <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="12" cy="12" r="5"/>
@@ -1201,7 +1171,6 @@
         </svg>
       </button>
 
-      <!-- QR Code Modal Button -->
       <button type="button" class="icon-btn" onclick="openModal('qrModal')" aria-label="QR Code" title="QR Code">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <rect x="3" y="3" width="7" height="7" rx="1"/>
@@ -1211,7 +1180,6 @@
         </svg>
       </button>
 
-      <!-- Instant 3-Language Switcher (AR / FR / EN) -->
       <div class="lang-switch" role="group" aria-label="Language">
         <button id="lang-ar" type="button" class="lang-btn active" onclick="setLanguage('ar')">ع</button>
         <button id="lang-fr" type="button" class="lang-btn" onclick="setLanguage('fr')">FR</button>
@@ -1221,44 +1189,38 @@
   </header>
 
   <!-- =================================================================
-       2. HERO PROFILE CARD (CLEAN COVER + 3D METALLIC GOLD LOGO ONLY)
+       2. HERO CARD (CLEAN COVER + 3D EMBOSSED METALLIC 'PC' CREST LOGO)
        ================================================================= -->
-  <section class="hero-card glass-card">
-    <!-- Clean Royal Moroccan Haute Couture Woven Silk & Arch Cover (Zero Clutter) -->
+  <section class="hero-card surface-card">
     <div class="cover-banner" id="coverBanner">
       <img id="coverImg" class="cover-img" alt="Prestige Caftan Fes Cover"
         onload="this.classList.add('loaded')" onerror="this.style.display='none'">
 
-      <svg class="cover-svg" viewBox="0 0 486 148" preserveAspectRatio="none" aria-hidden="true">
+      <svg class="cover-svg" viewBox="0 0 486 146" preserveAspectRatio="none" aria-hidden="true">
         <defs>
-          <linearGradient id="archGold" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#C59B38" stop-opacity="0.14"/>
-            <stop offset="30%" stop-color="#F3DD9F" stop-opacity="0.65"/>
-            <stop offset="50%" stop-color="#FFF5D6" stop-opacity="0.92"/>
-            <stop offset="70%" stop-color="#F3DD9F" stop-opacity="0.65"/>
-            <stop offset="100%" stop-color="#C59B38" stop-opacity="0.14"/>
+          <linearGradient id="archSaffron" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#F58529" stop-opacity="0.16"/>
+            <stop offset="35%" stop-color="#FFAC5C" stop-opacity="0.72"/>
+            <stop offset="50%" stop-color="#FFF3D1" stop-opacity="0.95"/>
+            <stop offset="65%" stop-color="#FFAC5C" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#F58529" stop-opacity="0.16"/>
           </linearGradient>
-          <pattern id="coutureSilk" width="26" height="26" patternUnits="userSpaceOnUse">
-            <path d="M13 0L26 13L13 26L0 13Z" fill="none" stroke="#F3DD9F" stroke-width="0.45" stroke-opacity="0.18"/>
+          <pattern id="saffronSilk" width="26" height="26" patternUnits="userSpaceOnUse">
+            <path d="M13 0L26 13L13 26L0 13Z" fill="none" stroke="#FFAC5C" stroke-width="0.45" stroke-opacity="0.18"/>
             <circle cx="13" cy="13" r="1.2" fill="#F3DD9F" fill-opacity="0.22"/>
           </pattern>
         </defs>
-        <rect width="486" height="148" fill="url(#coutureSilk)"/>
-        <!-- Outer Royal Arch -->
-        <path d="M22 148 L22 60 Q22 22 60 22 L172 22 Q243 4 314 22 L426 22 Q464 22 464 60 L464 148"
-          fill="none" stroke="url(#archGold)" stroke-width="1.35"/>
-        <!-- Inner Filigree Arch -->
-        <path d="M34 148 L34 66 Q34 34 66 34 L180 34 Q243 17 306 34 L420 34 Q452 34 452 66 L452 148"
-          fill="none" stroke="url(#archGold)" stroke-width="0.75" stroke-dasharray="4 4"/>
-        <!-- Center Moroccan 8-Point Star Accent -->
-        <path d="M243 20 L246.5 26 L253 26 L248 30 L249.8 36 L243 32.5 L236.2 36 L238 30 L233 26 L239.5 26 Z"
-          fill="#F3DD9F" fill-opacity="0.58"/>
+        <rect width="486" height="146" fill="url(#saffronSilk)"/>
+        <path d="M22 146 L22 58 Q22 22 60 22 L172 22 Q243 4 314 22 L426 22 Q464 22 464 58 L464 146"
+          fill="none" stroke="url(#archSaffron)" stroke-width="1.35"/>
+        <path d="M34 146 L34 64 Q34 34 66 34 L180 34 Q243 17 306 34 L420 34 Q452 34 452 64 L452 146"
+          fill="none" stroke="url(#archSaffron)" stroke-width="0.75" stroke-dasharray="4 4"/>
       </svg>
       <div class="cover-vignette"></div>
     </div>
 
     <div class="hero-body">
-      <!-- SCULPTED 3D EMBOSSED METALLIC GOLD LOGO (ONLY 3D ELEMENT IN PROFILE) -->
+      <!-- 3D EMBOSSED METALLIC 'PC' CREST LOGO (ONLY 3D RELIEF IN PROFILE) -->
       <div class="logo-3d-ring">
         <div class="logo-3d-inner">
           <div class="logo-3d-core">
@@ -1266,88 +1228,63 @@
               onload="this.style.display='block';document.getElementById('logo3dSvg').style.display='none'"
               onerror="this.style.display='none';document.getElementById('logo3dSvg').style.display='block'">
 
-            <svg id="logo3dSvg" class="logo-3d-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-label="Prestige Caftan Fes 3D Metallic Gold Logo">
+            <svg id="logo3dSvg" class="logo-3d-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-label="Prestige Caftan Fes 3D Metallic Crest">
               <defs>
-                <!-- Specular 3D Metallic Gold Surface -->
-                <linearGradient id="gFace" x1="8%" y1="0%" x2="92%" y2="100%">
-                  <stop offset="0%" stop-color="#FFFBE8"/>
-                  <stop offset="24%" stop-color="#F3DD9F"/>
-                  <stop offset="50%" stop-color="#C59B38"/>
-                  <stop offset="74%" stop-color="#F7E3A8"/>
-                  <stop offset="100%" stop-color="#875E10"/>
+                <linearGradient id="sFace" x1="8%" y1="0%" x2="92%" y2="100%">
+                  <stop offset="0%" stop-color="#FFF5D6"/>
+                  <stop offset="28%" stop-color="#F58529"/>
+                  <stop offset="56%" stop-color="#D95D1E"/>
+                  <stop offset="82%" stop-color="#F3DD9F"/>
+                  <stop offset="100%" stop-color="#94370A"/>
                 </linearGradient>
-                <!-- 3D Extrusion Bevel Depth -->
-                <linearGradient id="gDepth" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#7C550E"/>
-                  <stop offset="55%" stop-color="#4A3105"/>
-                  <stop offset="100%" stop-color="#291A02"/>
+                <linearGradient id="sDepth" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#8A3208"/>
+                  <stop offset="55%" stop-color="#541D03"/>
+                  <stop offset="100%" stop-color="#2E0F01"/>
                 </linearGradient>
-                <!-- Royal Crown Metallic Sheen -->
-                <linearGradient id="gCrown" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#FFFDF0"/>
-                  <stop offset="38%" stop-color="#EBC670"/>
-                  <stop offset="78%" stop-color="#AD7E20"/>
-                  <stop offset="100%" stop-color="#6B490B"/>
-                </linearGradient>
-                <!-- Soft Realistic 3D Embossed Drop Shadow -->
-                <filter id="embossShadow" x="-16%" y="-16%" width="132%" height="136%">
-                  <feDropShadow dx="0" dy="3.2" stdDeviation="2.4" flood-color="#231503" flood-opacity="0.44"/>
+                <filter id="sEmboss" x="-16%" y="-16%" width="132%" height="136%">
+                  <feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#2B1103" flood-opacity="0.42"/>
                 </filter>
               </defs>
 
-              <!-- Double Ornamental Fassi Crest Ring -->
-              <circle cx="80" cy="80" r="74" fill="none" stroke="url(#gFace)" stroke-width="2.2"/>
-              <circle cx="80" cy="80" r="68.5" fill="none" stroke="url(#gFace)" stroke-width="1" stroke-dasharray="3.5 3.5"/>
-              <circle cx="80" cy="80" r="63.5" fill="none" stroke="url(#gDepth)" stroke-width="0.65" opacity="0.48"/>
+              <circle cx="80" cy="80" r="74" fill="none" stroke="url(#sFace)" stroke-width="2.2"/>
+              <circle cx="80" cy="80" r="68.5" fill="none" stroke="url(#sFace)" stroke-width="1" stroke-dasharray="3.5 3.5"/>
 
-              <!-- Cardinal Gold Diamonds -->
-              <polygon points="80,6 83,10 80,14 77,10" fill="url(#gFace)"/>
-              <polygon points="80,146 83,150 80,154 77,150" fill="url(#gFace)"/>
-              <polygon points="6,80 10,83 14,80 10,77" fill="url(#gFace)"/>
-              <polygon points="146,80 150,83 154,80 150,77" fill="url(#gFace)"/>
-
-              <!-- 3D Sculpted Moroccan Royal Crown -->
-              <g filter="url(#embossShadow)">
+              <!-- 3D Embossed Moroccan Crown -->
+              <g filter="url(#sEmboss)">
                 <path d="M80 22 L87.5 36 L101 30 L94.8 46.5 L65.2 46.5 L59 30 L72.5 36 Z"
-                  fill="url(#gDepth)" transform="translate(1.5, 2.3)"/>
+                  fill="url(#sDepth)" transform="translate(1.4, 2.2)"/>
                 <path d="M80 22 L87.5 36 L101 30 L94.8 46.5 L65.2 46.5 L59 30 L72.5 36 Z"
-                  fill="url(#gCrown)" stroke="#FFF8DC" stroke-width="0.9" stroke-linejoin="round"/>
-                <circle cx="80" cy="18.5" r="2.7" fill="url(#gFace)" stroke="#7C550E" stroke-width="0.6"/>
-                <circle cx="58.5" cy="28" r="2.1" fill="url(#gFace)"/>
-                <circle cx="101.5" cy="28" r="2.1" fill="url(#gFace)"/>
-                <rect x="64.5" y="47.5" width="31" height="3.2" rx="1.6" fill="url(#gDepth)" transform="translate(0.9,1.2)"/>
-                <rect x="64.5" y="47.5" width="31" height="3.2" rx="1.6" fill="url(#gFace)" stroke="#FFF6D6" stroke-width="0.5"/>
+                  fill="url(#sFace)" stroke="#FFF5D6" stroke-width="0.9" stroke-linejoin="round"/>
+                <circle cx="80" cy="18.5" r="2.6" fill="url(#sFace)"/>
+                <rect x="64.5" y="47.5" width="31" height="3.2" rx="1.6" fill="url(#sFace)"/>
               </g>
 
-              <!-- 3D Extruded Intertwined Serif Monogram 'PC' -->
-              <g filter="url(#embossShadow)">
-                <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="#3B2503" transform="translate(2.5, 3.3)">PC</text>
-                <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="url(#gDepth)" transform="translate(1.2, 1.7)">PC</text>
-                <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="url(#gFace)" stroke="#FFF8DC" stroke-width="0.9">PC</text>
+              <!-- 3D Extruded 'PC' Monogram -->
+              <g filter="url(#sEmboss)">
+                <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="#3D1603" transform="translate(2.4, 3.2)">PC</text>
+                <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="url(#sDepth)" transform="translate(1.2, 1.7)">PC</text>
+                <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="url(#sFace)" stroke="#FFF5D6" stroke-width="0.9">PC</text>
               </g>
 
-              <!-- Micro-Engraved Fassi Divider & Origin -->
-              <path d="M46 118 H114" stroke="url(#gFace)" stroke-width="1.2" stroke-linecap="round"/>
-              <text x="80" y="131" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.8" fill="url(#gFace)">FÈS • MAROC</text>
+              <path d="M46 118 H114" stroke="url(#sFace)" stroke-width="1.2" stroke-linecap="round"/>
+              <text x="80" y="131" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.8" fill="url(#sFace)">FÈS • MAROC</text>
             </svg>
           </div>
         </div>
       </div>
 
-      <!-- Brand Title + Verified Gold Checkmark -->
       <div class="brand-row">
         <h1 id="dispName" class="brand-title serif-lux">Prestige Caftan Fes</h1>
-        <span class="verified-badge" title="Verified Couture House" aria-label="Verified">
+        <span class="verified-badge" title="Prestige Caftan Fes" aria-label="Verified">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
             <polyline points="20 6 9 17 4 12"/>
           </svg>
         </span>
       </div>
 
-      <!-- Luxury Tagline -->
       <p id="dispTagline" class="brand-tagline" data-i18n="tagline"></p>
 
-      <!-- Timeless 3-Item Trust Strip (NO Follower Numbers) -->
       <div class="trust-strip">
         <div class="trust-item">
           <span class="trust-ic">🏛️</span>
@@ -1363,8 +1300,7 @@
         </div>
       </div>
 
-      <!-- Full-Width Animated-Sheen vCard Save Button -->
-      <button type="button" class="btn btn-gold" onclick="downloadVCard()">
+      <button type="button" class="btn btn-primary" onclick="downloadVCard()">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
           <circle cx="8.5" cy="7" r="4"/>
@@ -1373,7 +1309,6 @@
         <span data-i18n="cta_save"></span>
       </button>
 
-      <!-- 3-Button Row: Smart WhatsApp + Direct Call + Quick Share -->
       <div class="action-3row">
         <button type="button" class="btn btn-wa" onclick="openModal('waModal')">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -1401,14 +1336,14 @@
         </button>
       </div>
 
-      <!-- Sleek 2026 Luxury Glass Social Pills (NO Follower Counts) -->
+      <!-- Clean Non-Overlapping Instagram & TikTok Cards (Zero Follower Numbers) -->
       <div class="social-grid">
         <a id="igLink" href="https://www.instagram.com/prestige_caftan_fes/" target="_blank" rel="noopener" class="social-pill">
-          <div class="soc-icon-box">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <div class="soc-icon-box ig">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="2" y="2" width="20" height="20" rx="5"/>
               <circle cx="12" cy="12" r="4"/>
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
             </svg>
           </div>
           <div class="soc-info">
@@ -1419,7 +1354,7 @@
         </a>
 
         <a id="ttLink" href="https://www.tiktok.com/@prestige_caftan_fes" target="_blank" rel="noopener" class="social-pill">
-          <div class="soc-icon-box">
+          <div class="soc-icon-box tt">
             <svg viewBox="0 0 24 24" fill="currentColor">
               <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
             </svg>
@@ -1435,9 +1370,9 @@
   </section>
 
   <!-- =================================================================
-       3. INTERACTIVE 2026 SEGMENTED APP TABS (NO ENDLESS SCROLL)
+       3. INTERACTIVE 3-TAB NAVIGATION
        ================================================================= -->
-  <nav id="tabsAnchor" class="tab-bar glass-card" role="tablist" aria-label="Profile Sections">
+  <nav id="tabsAnchor" class="tab-bar surface-card" role="tablist" aria-label="Profile Sections">
     <button type="button" role="tab" aria-selected="true" id="tabBtn-collections" class="tab-btn active" onclick="switchTab('collections')">
       <span class="t-ic">👑</span>
       <span data-i18n="tab_1"></span>
@@ -1454,21 +1389,18 @@
 
   <!-- ==================== TAB 1: COLLECTIONS & SERVICES ==================== -->
   <section id="panel-collections" class="tab-panel active" role="tabpanel">
-    <div class="sec-card glass-card">
+    <div class="sec-card surface-card">
       <div class="sec-head">
         <h2 class="sec-title"><span class="sec-diamond"></span><span data-i18n="sec1_title"></span></h2>
         <span class="sec-sub" data-i18n="sec1_sub"></span>
       </div>
 
-      <!-- Editorial Bio -->
       <p id="dispBio" class="bio-text" data-i18n="bio"></p>
 
-      <!-- Luxury Italic Marketing Quote Card -->
       <div class="quote-card">
         <p data-i18n="quote_text"></p>
       </div>
 
-      <!-- 4 Compact Quality Guarantee Badges -->
       <h3 class="guar-title"><span>✦</span><span data-i18n="guar_title"></span></h3>
       <div class="guar-grid">
         <div class="guar-badge"><span class="guar-check">✓</span><span data-i18n="g1"></span></div>
@@ -1477,9 +1409,7 @@
         <div class="guar-badge"><span class="guar-check">✓</span><span data-i18n="g4"></span></div>
       </div>
 
-      <!-- 5 Detailed Collection & Service Cards -->
       <div class="col-list">
-        <!-- 1. Luxury Moroccan Caftan -->
         <article class="col-card">
           <div class="col-top">
             <span class="col-ic">👑</span>
@@ -1492,7 +1422,6 @@
           <button type="button" class="col-cta" onclick="inquireCollection('cat1Title')" data-i18n="btn_inquire"></button>
         </article>
 
-        <!-- 2. Haute Couture Takchita -->
         <article class="col-card">
           <div class="col-top">
             <span class="col-ic">✨</span>
@@ -1505,7 +1434,6 @@
           <button type="button" class="col-cta" onclick="inquireCollection('cat2Title')" data-i18n="btn_inquire"></button>
         </article>
 
-        <!-- 3. Fassi Moroccan Djellaba -->
         <article class="col-card">
           <div class="col-top">
             <span class="col-ic">🪡</span>
@@ -1518,7 +1446,6 @@
           <button type="button" class="col-cta" onclick="inquireCollection('cat3Title')" data-i18n="btn_inquire"></button>
         </article>
 
-        <!-- 4. Bridal & Grand Occasions -->
         <article class="col-card">
           <div class="col-top">
             <span class="col-ic">💎</span>
@@ -1531,8 +1458,7 @@
           <button type="button" class="col-cta" onclick="inquireCollection('cat5Title')" data-i18n="btn_inquire"></button>
         </article>
 
-        <!-- 5. Wholesale for Boutiques & Resellers -->
-        <article class="col-card" style="border-color:var(--gold-bdr-hi)">
+        <article class="col-card" style="border-color:var(--accent-bdr-hi)">
           <div class="col-top">
             <span class="col-ic">🛍️</span>
             <div>
@@ -1547,16 +1473,15 @@
     </div>
   </section>
 
-  <!-- ==================== TAB 2: OUR 2 BOUTIQUES IN FES ==================== -->
+  <!-- ==================== TAB 2: TWO BOUTIQUES IN FES ==================== -->
   <section id="panel-boutiques" class="tab-panel" role="tabpanel">
-    <div class="sec-card glass-card">
+    <div class="sec-card surface-card">
       <div class="sec-head">
         <h2 class="sec-title"><span class="sec-diamond"></span><span data-i18n="sec2_title"></span></h2>
         <span class="sec-sub" data-i18n="sec2_sub"></span>
       </div>
 
       <div class="branch-list">
-        <!-- Branch 1: Fes Jdid -->
         <article class="branch-card">
           <div class="br-head">
             <h3 class="br-title" data-i18n="b1_name"></h3>
@@ -1567,11 +1492,10 @@
           <div class="br-acts">
             <a href="https://maps.app.goo.gl/cHE8D8ZCADkWTXzH7" target="_blank" rel="noopener" class="br-btn">📍 Google Maps</a>
             <a href="https://waze.com/ul?q=Prestige%20caftan%20fes%20Grand%20Boulevard%20Fes%20Jdid" target="_blank" rel="noopener" class="br-btn">🚗 Waze</a>
-            <a href="https://search.google.com/local/writereview?placeid=ChIJ2yFrDen1nw0RTYQoKte0PDk" target="_blank" rel="noopener" class="br-btn gold">★ <span data-i18n="btn_rev"></span></a>
+            <a href="https://search.google.com/local/writereview?placeid=ChIJ2yFrDen1nw0RTYQoKte0PDk" target="_blank" rel="noopener" class="br-btn accent">★ <span data-i18n="btn_rev"></span></a>
           </div>
         </article>
 
-        <!-- Branch 2: Route Ain Chkef -->
         <article class="branch-card">
           <div class="br-head">
             <h3 class="br-title" data-i18n="b2_name"></h3>
@@ -1582,12 +1506,11 @@
           <div class="br-acts">
             <a href="https://maps.app.goo.gl/mfoyN7fQEswe17p57" target="_blank" rel="noopener" class="br-btn">📍 Google Maps</a>
             <a href="https://waze.com/ul?q=Prestige%20caftan%20Fes%202%20Route%20Ain%20Chkef%20Fes" target="_blank" rel="noopener" class="br-btn">🚗 Waze</a>
-            <a href="https://search.google.com/local/writereview?placeid=ChIJWXTVCQCLnw0Rz7a1dyTq3pY" target="_blank" rel="noopener" class="br-btn gold">★ <span data-i18n="btn_rev"></span></a>
+            <a href="https://search.google.com/local/writereview?placeid=ChIJWXTVCQCLnw0Rz7a1dyTq3pY" target="_blank" rel="noopener" class="br-btn accent">★ <span data-i18n="btn_rev"></span></a>
           </div>
         </article>
       </div>
 
-      <!-- Dedicated 5★ Google Reviews Luxury Banner -->
       <div class="rev-banner">
         <div class="rev-stars">★★★★★</div>
         <h3 data-i18n="rev_title"></h3>
@@ -1602,13 +1525,12 @@
 
   <!-- ==================== TAB 3: ORDERS & WORLDWIDE SHIPPING ==================== -->
   <section id="panel-shipping" class="tab-panel" role="tabpanel">
-    <div class="sec-card glass-card">
+    <div class="sec-card surface-card">
       <div class="sec-head">
         <h2 class="sec-title"><span class="sec-diamond"></span><span data-i18n="sec3_title"></span></h2>
         <span class="sec-sub" data-i18n="sec3_sub"></span>
       </div>
 
-      <!-- 3-Step Visual Ordering Guide -->
       <div class="step-list">
         <div class="step-item">
           <span class="step-num">1</span>
@@ -1633,7 +1555,6 @@
         </div>
       </div>
 
-      <!-- Coverage Cards: Morocco & Worldwide -->
       <div class="cov-grid">
         <div class="cov-card">
           <div class="cov-ic">🇲🇦</div>
@@ -1647,7 +1568,6 @@
         </div>
       </div>
 
-      <!-- Cloud-Editable Shipping Notice -->
       <div class="ship-note">
         <span style="font-size:18px;line-height:1">✈️</span>
         <span id="dispShippingText" data-i18n="shipping_text"></span>
@@ -1662,7 +1582,6 @@
     </div>
   </section>
 
-  <!-- Subtle Powered-by Footer -->
   <footer class="footer">
     © <span id="yr">2026</span> Prestige Caftan Fes • Powered by
     <a href="https://cartepro414-alt.github.io/cartepro-maroc/" target="_blank" rel="noopener">CartePro Maroc</a>
@@ -1748,11 +1667,11 @@
 
     <div class="qr-frame">
       <img id="qrImg" width="186" height="186" alt="QR Code Prestige Caftan Fes" style="display:block;border-radius:8px"
-        onerror="this.src='https://placehold.co/186x186/FAF6EE/8F6717?text=QR+Code'">
+        onerror="this.src='https://placehold.co/186x186/FFFDF9/A63F0D?text=QR+Code'">
     </div>
 
     <div class="qr-acts">
-      <button type="button" class="btn btn-gold" style="margin-bottom:0;min-height:42px;font-size:12.2px" onclick="shareProfileLink()" data-i18n="qr_share"></button>
+      <button type="button" class="btn btn-primary" style="margin-bottom:0;min-height:42px;font-size:12.2px" onclick="shareProfileLink()" data-i18n="qr_share"></button>
       <button type="button" class="btn btn-share" style="min-height:42px;font-size:12.2px" onclick="copyProfileLink()" data-i18n="qr_copy"></button>
     </div>
   </div>
@@ -1762,8 +1681,7 @@
 
 <script>
 /* =====================================================================
-   PRE-CONNECTED GOOGLE SHEETS CLOUD CMS (CLIENT SELF-MANAGEMENT)
-   Vertical 2-Column CSV: field,value (Row 1 headers, Rows 2+ overrides)
+   GOOGLE SHEETS VERTICAL CSV SYNC (CLIENT SELF-MANAGEMENT)
    ===================================================================== */
 const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ6-tAn8WCpjPVWyUe9gUmb0aI9bvbkXr7HccuCt3OflpbMJujST0hTnCd3Y4HoUCbfkMTmR3iS1y-n/pub?gid=0&single=true&output=csv";
 
@@ -1795,9 +1713,6 @@ const CONFIG = {
 
 let currentLang = "ar";
 
-/* =====================================================================
-   TRILINGUAL LUXURY DICTIONARY (AR RTL / FR LTR / EN LTR)
-   ===================================================================== */
 const I18N = {
   ar: {
     tagline: "الأناقة المغربية الأصيلة — البيع بالجملة والتقسيط",
@@ -2083,9 +1998,6 @@ const I18N = {
   }
 };
 
-/* =====================================================================
-   LANGUAGE & THEME CONTROLLERS
-   ===================================================================== */
 function setLanguage(lang) {
   if (!I18N[lang]) return;
   currentLang = lang;
@@ -2102,12 +2014,10 @@ function setLanguage(lang) {
     if (dict[key]) el.innerHTML = dict[key];
   });
 
-  // Update WhatsApp modal selects & placeholder
   document.getElementById("mIntent").innerHTML = dict.wm_intents.map(v => `<option value="${v}">${v}</option>`).join("");
   document.getElementById("mBranch").innerHTML = dict.wm_branches.map(v => `<option value="${v}">${v}</option>`).join("");
   document.getElementById("mName").placeholder = dict.wm_placeholder;
 
-  // Active language button state
   ["ar", "fr", "en"].forEach(code => {
     document.getElementById("lang-" + code).classList.toggle("active", code === lang);
   });
@@ -2122,9 +2032,6 @@ function toggleTheme() {
   document.getElementById("iconMoon").style.display = isDark ? "block" : "none";
 }
 
-/* =====================================================================
-   INTERACTIVE 3-TAB NAVIGATION
-   ===================================================================== */
 function switchTab(tabKey, scrollToTabs = false) {
   ["collections", "boutiques", "shipping"].forEach(k => {
     const btn = document.getElementById("tabBtn-" + k);
@@ -2140,9 +2047,6 @@ function switchTab(tabKey, scrollToTabs = false) {
   }
 }
 
-/* =====================================================================
-   LIVE OPEN/CLOSED CALCULATOR (AFRICA/CASABLANCA TIMEZONE)
-   ===================================================================== */
 function updateLiveStatus() {
   let day, mins;
   try {
@@ -2164,10 +2068,7 @@ function updateLiveStatus() {
     mins = now.getHours() * 60 + now.getMinutes();
   }
 
-  // Branch 1 (Fes Jdid): Fri closed; Mon-Thu, Sat-Sun 11:00 (660) – 21:30 (1290)
   const b1Open = day !== 5 && mins >= 660 && mins <= 1290;
-
-  // Branch 2 (Route Ain Chkef): Fri 15:00(900)-23:30(1410); Sun 12:30(750)-23:00(1380); others 11:30(690)-23:00(1380)
   let b2Open = false;
   if (day === 5) b2Open = mins >= 900 && mins <= 1410;
   else if (day === 0) b2Open = mins >= 750 && mins <= 1380;
@@ -2184,9 +2085,6 @@ function updateLiveStatus() {
   paintBadge("status-b2", b2Open);
 }
 
-/* =====================================================================
-   WHATSAPP COLLECTION INQUIRY & SMART INTENT MODAL
-   ===================================================================== */
 function inquireCollection(titleId) {
   const el = document.getElementById(titleId);
   const title = el ? el.textContent.trim() : "";
@@ -2212,9 +2110,6 @@ function submitWhatsApp(e) {
   closeModal("waModal");
 }
 
-/* =====================================================================
-   DYNAMIC VCARD 3.0 (.VCF) GENERATOR
-   ===================================================================== */
 function downloadVCard() {
   const vc = [
     "BEGIN:VCARD",
@@ -2242,9 +2137,6 @@ function downloadVCard() {
   showToast(I18N[currentLang].toast_vcard);
 }
 
-/* =====================================================================
-   MODALS, SHARE & SAFE IFRAME-COMPATIBLE CLIPBOARD COPY
-   ===================================================================== */
 function openModal(id) { document.getElementById(id).classList.add("open"); }
 function closeModal(id) { document.getElementById(id).classList.remove("open"); }
 
@@ -2286,13 +2178,9 @@ function showToast(msg) {
   toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
 }
 
-/* =====================================================================
-   SMART GOOGLE DRIVE IMAGE LINK CONVERTER + VERTICAL CSV CLOUD SYNC
-   ===================================================================== */
 function resolveImageUrl(rawUrl) {
   if (!rawUrl) return "";
   const url = rawUrl.trim();
-  // Convert Google Drive file share links -> direct displayable image URL
   const fileMatch = url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
   if (fileMatch && fileMatch[1]) {
     return "https://lh3.googleusercontent.com/d/" + fileMatch[1];
@@ -2318,7 +2206,6 @@ function applyConfig(c) {
   if (c.addr1) document.getElementById("dispAddr1").textContent = "📍 " + c.addr1;
   if (c.addr2) document.getElementById("dispAddr2").textContent = "📍 " + c.addr2;
 
-  // Apply text overrides in Arabic default mode
   if (currentLang === "ar") {
     if (c.tagline) document.getElementById("dispTagline").textContent = c.tagline;
     if (c.bio) document.getElementById("dispBio").textContent = c.bio;
@@ -2335,7 +2222,6 @@ function applyConfig(c) {
     if (c.hours2) document.getElementById("dispHours2").textContent = c.hours2;
   }
 
-  // Logo image override (empty -> restores 3D metallic gold SVG emblem)
   const logoImg = document.getElementById("customLogoImg");
   const logoSvg = document.getElementById("logo3dSvg");
   const resolvedLogo = resolveImageUrl(c.logoUrl);
@@ -2346,7 +2232,6 @@ function applyConfig(c) {
     logoSvg.style.display = "block";
   }
 
-  // Cover image override (empty -> clean Moroccan silk & gold arch texture)
   const coverImg = document.getElementById("coverImg");
   const resolvedCover = resolveImageUrl(c.coverUrl);
   if (resolvedCover) {
@@ -2358,7 +2243,6 @@ function applyConfig(c) {
   }
 }
 
-/* RFC-4180 Compliant CSV Parser (handles quoted commas & embedded newlines) */
 function parseVerticalCsv(csvText) {
   const rows = [];
   let row = [], cell = "", inQuotes = false;
@@ -2397,10 +2281,9 @@ function parseVerticalCsv(csvText) {
   return rows;
 }
 
-/* Instant Render from Local Cache + Non-Blocking Live Google Sheets Sync */
 async function syncFromGoogleSheet() {
   try {
-    const cached = localStorage.getItem("pcf_vip_cloud_v3");
+    const cached = localStorage.getItem("pcf_vip_saffron_v1");
     if (cached) {
       Object.assign(CONFIG, JSON.parse(cached));
       applyConfig(CONFIG);
@@ -2417,22 +2300,16 @@ async function syncFromGoogleSheet() {
     for (let i = 1; i < rows.length; i++) {
       const key = (rows[i][0] || "").trim();
       const val = (rows[i][1] || "").trim();
-      if (key) {
-        // Allow explicit clearing of logoUrl / coverUrl when emptied in Google Sheet
-        if (val || key === "logoUrl" || key === "coverUrl") {
-          remote[key] = val;
-        }
+      if (key && (val || key === "logoUrl" || key === "coverUrl")) {
+        remote[key] = val;
       }
     }
     Object.assign(CONFIG, remote);
-    localStorage.setItem("pcf_vip_cloud_v3", JSON.stringify(CONFIG));
+    localStorage.setItem("pcf_vip_saffron_v1", JSON.stringify(CONFIG));
     applyConfig(CONFIG);
   } catch (e) {}
 }
 
-/* =====================================================================
-   INITIALIZATION
-   ===================================================================== */
 document.addEventListener("keydown", e => {
   if (e.key === "Escape") {
     document.querySelectorAll(".modal-bg.open").forEach(m => m.classList.remove("open"));
@@ -2446,7 +2323,7 @@ document.querySelectorAll(".modal-bg").forEach(m => {
 
 document.getElementById("yr").textContent = new Date().getFullYear();
 document.getElementById("qrImg").src =
-  "https://api.qrserver.com/v1/create-qr-code/?size=200x200&color=231B12&bgcolor=FFFFFF&data=" +
+  "https://api.qrserver.com/v1/create-qr-code/?size=200x200&color=231912&bgcolor=FFFFFF&data=" +
   encodeURIComponent(CONFIG.url);
 
 setLanguage("ar");
