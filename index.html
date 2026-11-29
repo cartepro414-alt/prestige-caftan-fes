@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="theme-color" content="#D95D1E">
-  <title>Prestige Caftan Fes — دار الأزياء المغربية الفاخرة | البيع بالجملة والتقسيط</title>
-  <meta name="description" content="Prestige Caftan Fes — دار القفطان المغربي الملكي، التكشيطة الفاسية العصرية والتقليدية، والجلابة المغربية. البيع بالجملة والتقسيط مع الشحن السريع داخل المغرب وإلى جميع دول العالم.">
+  <title>Prestige Caftan Fes — دار الأزياء ومصنع القفطان المغربي الفاخر بفاس</title>
+  <meta name="description" content="Prestige Caftan Fes — دار ومصنع القفطان المغربي الملكي، التكشيطة الفاسية العصرية والتقليدية، والجلابة المغربية. إنتاج من الصفر وبأي كمية، البيع بالجملة والتقسيط مع الشحن السريع داخل المغرب وإلى جميع دول العالم.">
 
   <!-- Open Graph / WhatsApp & Social Preview Meta Tags -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cartepro414-alt.github.io/prestige-caftan-fes/">
   <meta property="og:title" content="Prestige Caftan Fes — الأناقة المغربية الأصيلة">
-  <meta property="og:description" content="قفطان مغربي ملكي • تكشيطة فاسية • جلابة • البيع بالجملة والتقسيط • شحن سريع داخل المغرب وإلى جميع دول العالم. فرعا فاس الجديد وطريق عين الشقف.">
+  <meta property="og:description" content="مصنع ودار القفطان المغربي بفاس • إنتاج من الصفر وبأي كمية • البيع بالجملة والتقسيط • توصيل محلي وعالمي. فرعا فاس الجديد وطريق عين الشقف.">
   <meta property="og:image" content="https://cartepro414-alt.github.io/prestige-caftan-fes/logo-share.png">
   <meta property="og:image:alt" content="Prestige Caftan Fes Logo">
   <meta property="og:site_name" content="Prestige Caftan Fes">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Prestige Caftan Fes — الأناقة المغربية الأصيلة">
-  <meta name="twitter:description" content="دار القفطان والتكشيطة المغربية الفاخرة بفاس — البيع بالجملة والتقسيط والتوصيل الدولي.">
+  <meta name="twitter:description" content="مصنع ودار القفطان والتكشيطة المغربية الفاخرة بفاس — البيع بالجملة والتقسيط والتوصيل المحلي والدولي.">
   <meta name="twitter:image" content="https://cartepro414-alt.github.io/prestige-caftan-fes/logo-share.png">
 
   <!-- Bespoke Royal Saffron & Gold 'PC' Crest Favicon -->
@@ -30,28 +30,30 @@
 
   <style>
     /* =====================================================================
-       1. DESIGN TOKENS — ROYAL SAFFRON ORANGE & WARM CHAMPAGNE GOLD (VIP)
-       Flat Luxury UI — Only the central 'PC' Crest uses 3D embossed relief.
+       1. DESIGN TOKENS — ROYAL SAFFRON ORANGE, CHAMPAGNE GOLD & IVORY (VIP)
        ===================================================================== */
     :root {
       --bg-top: #FFFDF9;
       --bg-bot: #F7EFE2;
-      --glass-card: #FFFFFF;
-      --glass-soft: #FDF8F0;
+      --glass-card: rgba(255, 255, 255, 0.94);
+      --glass-soft: rgba(253, 248, 240, 0.92);
       --glass-pill: #F7EFE2;
       --accent-hi: #FF9E44;
       --accent: #D95D1E;
       --accent-dk: #A63F0D;
       --gold: #C59B38;
       --gold-hi: #F3DD9F;
+      --gold-dk: #8C6818;
       --accent-grad: linear-gradient(135deg, #F58529 0%, #D95D1E 54%, #A63F0D 100%);
-      --accent-bdr: rgba(217, 93, 30, 0.24);
-      --accent-bdr-hi: rgba(217, 93, 30, 0.56);
+      --gold-grad: linear-gradient(135deg, #F3DD9F 0%, #C59B38 55%, #9B7520 100%);
+      --accent-bdr: rgba(217, 93, 30, 0.22);
+      --accent-bdr-hi: rgba(217, 93, 30, 0.54);
+      --gold-bdr: rgba(197, 155, 56, 0.36);
       --accent-tint: rgba(217, 93, 30, 0.08);
       --txt-main: #231912;
       --txt-sub: #5E4B3B;
       --txt-mut: #85705D;
-      --shd-card: 0 14px 32px -14px rgba(35, 25, 18, 0.11), 0 1px 2px rgba(217, 93, 30, 0.06);
+      --shd-card: 0 16px 36px -14px rgba(35, 25, 18, 0.12), 0 1px 2px rgba(217, 93, 30, 0.06);
       --shd-accent: 0 12px 24px -6px rgba(217, 93, 30, 0.38);
       --open-bg: rgba(21, 128, 61, 0.11);
       --open-fg: #15803D;
@@ -61,36 +63,40 @@
       --radius-xl: 26px;
       --radius-lg: 20px;
       --radius-md: 15px;
+      --bg-tex-opacity: 0.11;
     }
 
     /* Dark Mode: Deep Espresso & Vibrant Saffron Gold */
     body.theme-dark {
       --bg-top: #140F0B;
       --bg-bot: #1F1711;
-      --glass-card: #221913;
-      --glass-soft: #2B2018;
+      --glass-card: rgba(34, 25, 19, 0.94);
+      --glass-soft: rgba(43, 32, 24, 0.92);
       --glass-pill: #2F231A;
       --accent-hi: #FFAC5C;
       --accent: #E86A24;
       --accent-dk: #FF9E44;
       --gold: #E4BD62;
       --gold-hi: #FFF0C2;
+      --gold-dk: #B89036;
       --accent-bdr: rgba(232, 106, 36, 0.26);
       --accent-bdr-hi: rgba(245, 133, 41, 0.58);
-      --accent-tint: rgba(232, 106, 36, 0.12);
+      --gold-bdr: rgba(228, 189, 98, 0.34);
+      --accent-tint: rgba(232, 106, 36, 0.13);
       --txt-main: #FAF6EE;
       --txt-sub: #D8C9B7;
       --txt-mut: #A59582;
-      --shd-card: 0 20px 44px -14px rgba(0, 0, 0, 0.72);
+      --shd-card: 0 22px 48px -14px rgba(0, 0, 0, 0.74);
       --open-bg: rgba(34, 197, 94, 0.16);
       --open-fg: #4ADE80;
       --closed-bg: rgba(251, 146, 60, 0.16);
       --closed-fg: #FDBA74;
       --dock-bg: rgba(18, 13, 10, 0.97);
+      --bg-tex-opacity: 0.08;
     }
 
     /* =====================================================================
-       2. GLOBAL BASE & SUBTLE MOROCCAN ZELLIGE BACKDROP
+       2. GLOBAL BASE & REFINED MOROCCAN SILK DAMASK / BROCADE BACKDROP
        ===================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -106,12 +112,11 @@
       font-family: "Cairo", system-ui, -apple-system, sans-serif;
       background-color: var(--bg-top);
       background-image:
-        radial-gradient(circle at 86% 4%, rgba(245, 133, 41, 0.16), transparent 42%),
-        radial-gradient(circle at 12% 38%, rgba(197, 155, 56, 0.12), transparent 46%),
-        url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D95D1E' stroke-width='.5' stroke-opacity='.09'%3E%3Cpath d='M42 0L84 42L42 84L0 42Z'/%3E%3Cpath d='M42 14L70 42L42 70L14 42Z'/%3E%3Ccircle cx='42' cy='42' r='7'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(circle at 86% 4%, rgba(245, 133, 41, 0.15), transparent 42%),
+        radial-gradient(circle at 12% 38%, rgba(197, 155, 56, 0.13), transparent 46%),
         linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
-      background-size: 100% 100%, 100% 100%, 84px 84px, 100% 100%;
       overflow-x: hidden;
+      position: relative;
       transition: background-color 0.25s ease, color 0.25s ease;
     }
     html[dir="ltr"] body {
@@ -123,6 +128,25 @@
     a { color: inherit; text-decoration: none; }
     button { font-family: inherit; }
 
+    /* Refined Moroccan Brocade / Damask Background Layer (Auto-detects ./bg.* or falls back to fine geometric silk weave) */
+    .luxury-bg-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: var(--bg-tex-opacity);
+      background-repeat: repeat;
+      background-position: center top;
+      /* Fine geometric Moroccan silk damask CSS fallback (zero primitive doodles) */
+      background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C59B38' stroke-width='0.75'%3E%3Cpath d='M48 0L96 48L48 96L0 48Z' stroke-opacity='0.55'/%3E%3Cpath d='M48 12L84 48L48 84L12 48Z' stroke='%23D95D1E' stroke-opacity='0.45'/%3E%3Cpath d='M48 24L60 36L72 48L60 60L48 72L36 60L24 48L36 36Z' stroke-opacity='0.6'/%3E%3Ccircle cx='48' cy='48' r='5' stroke='%23D95D1E' stroke-opacity='0.55'/%3E%3Ccircle cx='0' cy='0' r='6' stroke-opacity='0.35'/%3E%3Ccircle cx='96' cy='0' r='6' stroke-opacity='0.35'/%3E%3Ccircle cx='0' cy='96' r='6' stroke-opacity='0.35'/%3E%3Ccircle cx='96' cy='96' r='6' stroke-opacity='0.35'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 96px 96px;
+      transition: opacity 0.35s ease;
+    }
+    .luxury-bg-layer.has-texture {
+      background-size: 420px auto;
+      opacity: var(--bg-tex-opacity);
+    }
+
     /* Mobile-First Centered App Shell */
     .app-shell {
       width: 100%;
@@ -130,19 +154,20 @@
       margin: 0 auto;
       padding: 12px 14px 104px;
       position: relative;
+      z-index: 1;
     }
     @media (min-width: 540px) {
       body { padding: 18px 0 36px; }
       .app-shell {
         border-radius: 32px;
-        background: linear-gradient(180deg, rgba(255, 253, 249, 0.65), rgba(247, 239, 226, 0.35));
-        border: 1px solid var(--accent-bdr);
-        box-shadow: 0 28px 76px -22px rgba(35, 25, 18, 0.14);
+        background: linear-gradient(180deg, rgba(255, 253, 249, 0.72), rgba(247, 239, 226, 0.45));
+        border: 1px solid var(--gold-bdr);
+        box-shadow: 0 28px 76px -22px rgba(35, 25, 18, 0.16);
         padding: 16px 16px 108px;
       }
       body.theme-dark .app-shell {
-        background: linear-gradient(180deg, rgba(34, 25, 19, 0.72), rgba(20, 15, 11, 0.45));
-        box-shadow: 0 30px 80px -22px rgba(0, 0, 0, 0.82);
+        background: linear-gradient(180deg, rgba(34, 25, 19, 0.78), rgba(20, 15, 11, 0.55));
+        box-shadow: 0 30px 80px -22px rgba(0, 0, 0, 0.84);
       }
     }
 
@@ -150,6 +175,8 @@
       background: var(--glass-card);
       border: 1px solid var(--accent-bdr);
       box-shadow: var(--shd-card);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
     }
 
     /* =====================================================================
@@ -166,8 +193,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
     .tb-brand {
       display: flex;
@@ -180,7 +207,7 @@
       height: 32px;
       border-radius: 50%;
       background: var(--bg-top);
-      border: 1px solid var(--accent-bdr-hi);
+      border: 1px solid var(--gold);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -242,24 +269,25 @@
     }
 
     /* =====================================================================
-       4. HERO CARD — CLEAN COVER + 3D EMBOSSED METALLIC 'PC' CREST LOGO
+       4. HERO CARD — FACEBOOK-STYLE COVER + WOVEN SFIFA BAND + 3D MEDALLION
        ===================================================================== */
     .hero-card {
       border-radius: var(--radius-xl);
       overflow: hidden;
       margin-bottom: 14px;
+      border: 1.2px solid var(--gold-bdr);
     }
 
-    /* Clean Saffron & Gold Moroccan Arch Cover (Zero Clutter) */
+    /* Clean 176px Facebook-Style Cover Banner */
     .cover-banner {
-      height: 146px;
+      height: 176px;
       position: relative;
       overflow: hidden;
       background-color: #2B1A0E;
       background-image:
-        radial-gradient(ellipse at 50% 115%, rgba(245, 133, 41, 0.45) 0%, transparent 64%),
-        radial-gradient(circle at 16% 18%, rgba(243, 221, 159, 0.26) 0%, transparent 46%),
-        radial-gradient(circle at 84% 22%, rgba(217, 93, 30, 0.28) 0%, transparent 48%),
+        radial-gradient(ellipse at 50% 115%, rgba(245, 133, 41, 0.48) 0%, transparent 64%),
+        radial-gradient(circle at 16% 18%, rgba(243, 221, 159, 0.28) 0%, transparent 46%),
+        radial-gradient(circle at 84% 22%, rgba(217, 93, 30, 0.30) 0%, transparent 48%),
         linear-gradient(135deg, #21140B 0%, #522911 50%, #24160C 100%);
     }
     .cover-img {
@@ -268,22 +296,46 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      opacity: 0;
-      transition: opacity 0.35s ease;
+      display: none;
+      z-index: 2;
+      transition: transform 0.6s ease;
     }
-    .cover-img.loaded { opacity: 1; }
+    .hero-card:hover .cover-img {
+      transform: scale(1.02);
+    }
     .cover-svg {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
+      z-index: 1;
       pointer-events: none;
     }
     .cover-vignette {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(20, 12, 7, 0.08) 0%, rgba(20, 12, 7, 0.42) 100%);
+      z-index: 3;
+      background: linear-gradient(180deg, rgba(20, 12, 7, 0.06) 0%, rgba(20, 12, 7, 0.38) 100%);
       pointer-events: none;
+    }
+
+    /* Fine Woven Gold & Saffron "Sfifa" Couture Band separating Cover & Hero Body */
+    .sfifa-band {
+      height: 8px;
+      width: 100%;
+      position: relative;
+      z-index: 4;
+      background: repeating-linear-gradient(
+        90deg,
+        #8C6818 0px,
+        #F3DD9F 4px,
+        #D95D1E 7px,
+        #F3DD9F 10px,
+        #8C6818 14px
+      );
+      border-top: 1px solid rgba(255, 248, 224, 0.7);
+      border-bottom: 1px solid rgba(140, 104, 24, 0.6);
+      box-shadow: 0 3px 10px rgba(197, 155, 56, 0.28);
     }
 
     .hero-body {
@@ -292,19 +344,20 @@
       position: relative;
     }
 
-    /* Overlapping 112px 3D Embossed Metallic Relief 'PC' Crest (Only 3D Look) */
+    /* Overlapping 116px 3D Metallic Medallion Logo Frame */
     .logo-3d-ring {
-      width: 112px;
-      height: 112px;
-      margin: -56px auto 12px;
+      width: 116px;
+      height: 116px;
+      margin: -60px auto 12px;
       border-radius: 50%;
       padding: 4px;
       position: relative;
       z-index: 10;
-      background: linear-gradient(145deg, #FFF3D1 0%, #F58529 38%, #9A3B0C 74%, #F3DD9F 100%);
+      background: linear-gradient(145deg, #FFF5D6 0%, #F58529 36%, #9A3B0C 72%, #F3DD9F 100%);
       box-shadow:
-        0 18px 34px -8px rgba(35, 25, 18, 0.34),
-        0 6px 14px -4px rgba(217, 93, 30, 0.42),
+        0 18px 34px -8px rgba(35, 25, 18, 0.36),
+        0 6px 16px -4px rgba(217, 93, 30, 0.44),
+        0 0 0 4px var(--bg-top),
         inset 0 2px 3px rgba(255, 251, 235, 0.92),
         inset 0 -2px 4px rgba(102, 38, 7, 0.62);
     }
@@ -313,7 +366,7 @@
       height: 100%;
       border-radius: 50%;
       padding: 2px;
-      background: linear-gradient(145deg, #F58529, #A63F0D);
+      background: linear-gradient(145deg, #F3DD9F, #A63F0D);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -324,7 +377,7 @@
       height: 100%;
       border-radius: 50%;
       background: radial-gradient(circle at 34% 26%, #FFFFFF 0%, #FFF9F0 60%, #F3E4CE 100%);
-      box-shadow: inset 0 4px 10px rgba(217, 93, 30, 0.20);
+      box-shadow: inset 0 4px 10px rgba(217, 93, 30, 0.18);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -341,12 +394,12 @@
       display: none;
     }
     .logo-3d-svg {
-      width: 96px;
-      height: 96px;
+      width: 100px;
+      height: 100px;
       display: block;
     }
 
-    /* Title, Verified Check & Tagline */
+    /* Brand Title, Verified Check & Tagline */
     .brand-row {
       display: inline-flex;
       align-items: center;
@@ -376,14 +429,35 @@
     }
     .verified-badge svg { width: 12px; height: 12px; }
     .brand-tagline {
-      margin: 6px 0 14px;
+      margin: 6px 0 13px;
       font-size: 13px;
       font-weight: 700;
       color: var(--accent-dk);
       line-height: 1.5;
     }
 
-    /* 3-Item Trust Strip (No Hardcoded Follower Numbers) */
+    /* Delicate Golden Ornamental Divider */
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 0 auto 13px;
+      max-width: 220px;
+    }
+    .ornament-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .ornament-gem {
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    /* 3-Item Trust Strip (Clean, Zero Clutter) */
     .trust-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -391,8 +465,8 @@
       padding: 10px 6px;
       border-radius: 18px;
       background: var(--glass-soft);
-      border: 1px solid var(--accent-bdr);
-      margin-bottom: 16px;
+      border: 1px solid var(--gold-bdr);
+      margin-bottom: 15px;
     }
     .trust-item {
       padding: 2px 4px;
@@ -403,12 +477,12 @@
       gap: 3px;
     }
     .trust-item:nth-child(2) {
-      border-inline-start: 1px solid var(--accent-bdr);
-      border-inline-end: 1px solid var(--accent-bdr);
+      border-inline-start: 1px solid var(--gold-bdr);
+      border-inline-end: 1px solid var(--gold-bdr);
     }
     .trust-ic { font-size: 15px; line-height: 1; }
     .trust-lbl {
-      font-size: 11px;
+      font-size: 10.8px;
       font-weight: 800;
       color: var(--txt-main);
       line-height: 1.25;
@@ -447,11 +521,11 @@
       display: grid;
       grid-template-columns: 1.25fr 1fr 0.95fr;
       gap: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
     .btn-wa {
       background: #25D366;
-      color: #092012;
+      color: #082412;
       font-size: 12.2px;
       padding: 10px 8px;
       box-shadow: 0 8px 18px -6px rgba(37, 211, 102, 0.36);
@@ -475,7 +549,37 @@
       padding: 10px 8px;
     }
 
-    /* Clean Non-Overlapping Social Cards (Zero Follower Counts) */
+    /* Quick Priority Row: GPS Boutiques + 5★ Google Reviews */
+    .priority-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .priority-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 10px;
+      border-radius: 14px;
+      font-size: 11.8px;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1px solid var(--gold-bdr);
+      background: linear-gradient(135deg, rgba(197, 155, 56, 0.11), rgba(217, 93, 30, 0.06));
+      color: var(--txt-main);
+      transition: transform 0.16s ease, border-color 0.2s ease;
+    }
+    .priority-pill:hover { border-color: var(--accent); }
+    .priority-pill:active { transform: scale(0.97); }
+    .priority-pill.rev-pill {
+      background: linear-gradient(135deg, rgba(245, 133, 41, 0.13), rgba(243, 221, 159, 0.16));
+      color: var(--accent-dk);
+      border-color: var(--accent-bdr-hi);
+    }
+
+    /* Clean Non-Overlapping Social Cards (Zero Follower Numbers) */
     .social-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -564,7 +668,7 @@
       color: var(--txt-sub);
       border-radius: 15px;
       padding: 10px 6px;
-      font-size: 11.5px;
+      font-size: 11.4px;
       font-weight: 800;
       display: flex;
       flex-direction: column;
@@ -609,7 +713,7 @@
       gap: 8px;
       padding-bottom: 11px;
       margin-bottom: 13px;
-      border-bottom: 1px solid var(--accent-bdr);
+      border-bottom: 1px solid var(--gold-bdr);
     }
     .sec-title {
       margin: 0;
@@ -633,7 +737,7 @@
     }
 
     /* =====================================================================
-       6. TAB 1 — COLLECTIONS & SERVICES
+       6. TAB 1 — COLLECTIONS, FACTORY BANNER & SERVICES
        ===================================================================== */
     .bio-text {
       margin: 0 0 14px;
@@ -644,9 +748,9 @@
     .quote-card {
       padding: 13px 15px;
       border-radius: 17px;
-      background: linear-gradient(135deg, rgba(217, 93, 30, 0.11), rgba(197, 155, 56, 0.06));
-      border: 1px solid var(--accent-bdr-hi);
-      margin-bottom: 15px;
+      background: linear-gradient(135deg, rgba(217, 93, 30, 0.10), rgba(197, 155, 56, 0.08));
+      border: 1px solid var(--gold-bdr);
+      margin-bottom: 14px;
       text-align: center;
     }
     .quote-card p {
@@ -656,6 +760,48 @@
       font-style: italic;
       line-height: 1.75;
       color: var(--txt-main);
+    }
+
+    /* Concise & Elegant Own Factory Banner */
+    .factory-banner {
+      padding: 14px 14px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(217, 93, 30, 0.11), rgba(197, 155, 56, 0.14));
+      border: 1.2px solid var(--gold);
+      margin-bottom: 15px;
+    }
+    .factory-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+    .factory-title {
+      margin: 0;
+      font-size: 13.8px;
+      font-weight: 900;
+      color: var(--txt-main);
+    }
+    .factory-desc {
+      margin: 0 0 10px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--txt-sub);
+    }
+    .factory-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .fac-pill {
+      padding: 7px 6px;
+      border-radius: 11px;
+      background: var(--bg-top);
+      border: 1px solid var(--gold-bdr);
+      text-align: center;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--accent-dk);
     }
 
     .guar-title {
@@ -900,7 +1046,7 @@
     }
 
     /* =====================================================================
-       8. TAB 3 — ORDERS & WORLDWIDE SHIPPING
+       8. TAB 3 — ORDERS & LOCAL / WORLDWIDE SHIPPING
        ===================================================================== */
     .step-list {
       display: flex;
@@ -964,14 +1110,41 @@
       line-height: 1.6;
     }
 
+    /* Footer with Discreet Client Admin CMS Lock Button */
     .footer {
-      text-align: center;
-      padding: 6px 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 6px 12px;
       font-size: 11.4px;
       font-weight: 600;
       color: var(--txt-mut);
     }
+    .footer-copy {
+      flex: 1;
+      text-align: center;
+    }
     .footer a { color: var(--accent-dk); font-weight: 800; }
+    .admin-lock-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      border: 1px solid var(--accent-bdr);
+      background: var(--glass-soft);
+      color: var(--txt-mut);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 13px;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+    .admin-lock-btn:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
 
     /* =====================================================================
        9. STICKY FLOATING MOBILE BOTTOM DOCK
@@ -1013,12 +1186,12 @@
     .dk-btn:active { transform: scale(0.95); }
     .dk-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
     .dk-call { background: rgba(255, 255, 255, 0.12); color: #FFFFFF; }
-    .dk-wa { background: #25D366; color: #092012; }
+    .dk-wa { background: #25D366; color: #082412; }
     .dk-map { background: rgba(255, 172, 92, 0.20); color: #FFF3E0; }
     .dk-save { background: var(--accent-grad); color: #FFFFFF; }
 
     /* =====================================================================
-       10. MODALS & TOAST NOTIFICATION
+       10. MODALS (WHATSAPP, QR CODE, CLIENT ADMIN CMS) & TOAST
        ===================================================================== */
     .modal-bg {
       position: fixed;
@@ -1035,7 +1208,9 @@
     .modal-bg.open { display: flex; }
     .modal-card {
       width: 100%;
-      max-width: 400px;
+      max-width: 420px;
+      max-height: 88vh;
+      overflow-y: auto;
       border-radius: 26px;
       padding: 22px 18px;
       background: var(--bg-top);
@@ -1065,33 +1240,78 @@
       color: var(--accent-dk);
     }
     .modal-sub {
-      margin: 0 0 16px;
+      margin: 0 0 14px;
       font-size: 12px;
       color: var(--txt-mut);
     }
-    .field-grp { margin-bottom: 12px; text-align: start; }
+    .field-grp { margin-bottom: 11px; text-align: start; }
     .field-lbl {
       display: block;
-      font-size: 11.8px;
+      font-size: 11.6px;
       font-weight: 800;
       color: var(--txt-sub);
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
     .field-in {
       width: 100%;
-      padding: 11px 13px;
+      padding: 10px 12px;
       border-radius: 13px;
       font-family: inherit;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       background: var(--glass-card);
       border: 1.2px solid var(--accent-bdr-hi);
       color: var(--txt-main);
       outline: none;
     }
+    textarea.field-in {
+      min-height: 68px;
+      resize: vertical;
+    }
     .field-in:focus {
       border-color: var(--accent);
       box-shadow: 0 0 0 3px rgba(217, 93, 30, 0.16);
+    }
+
+    .upload-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .upload-box {
+      border: 1.5px dashed var(--gold);
+      border-radius: 14px;
+      padding: 10px 8px;
+      text-align: center;
+      background: var(--glass-soft);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--txt-main);
+    }
+    .upload-box input { display: none; }
+    .upload-status {
+      display: block;
+      margin-top: 3px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--accent-dk);
+    }
+
+    .admin-err {
+      display: none;
+      padding: 9px 12px;
+      border-radius: 12px;
+      background: rgba(185, 28, 28, 0.12);
+      border: 1px solid rgba(185, 28, 28, 0.35);
+      color: #B91C1C;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 11px;
+    }
+    body.theme-dark .admin-err {
+      color: #FCA5A5;
     }
 
     .qr-frame {
@@ -1140,14 +1360,17 @@
       .action-3row .btn-share { grid-column: 1 / -1; }
       .guar-grid { grid-template-columns: 1fr; }
       .social-grid { grid-template-columns: 1fr; }
+      .priority-row { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
+<!-- Luxury Moroccan Silk Damask / Auto-detected Local Brocade Texture Layer -->
+<div id="luxuryBgLayer" class="luxury-bg-layer" aria-hidden="true"></div>
 
 <div class="app-shell">
   <!-- =================================================================
-       1. STICKY TOP BAR
+       1. STICKY TOP UTILITY BAR
        ================================================================= -->
   <header class="topbar surface-card">
     <div class="tb-brand">
@@ -1189,14 +1412,14 @@
   </header>
 
   <!-- =================================================================
-       2. HERO CARD (CLEAN COVER + 3D EMBOSSED METALLIC 'PC' CREST LOGO)
+       2. HERO CARD — COVER + WOVEN SFIFA BAND + 3D MEDALLION + PRIORITY CTAS
        ================================================================= -->
   <section class="hero-card surface-card">
     <div class="cover-banner" id="coverBanner">
-      <img id="coverImg" class="cover-img" alt="Prestige Caftan Fes Cover"
-        onload="this.classList.add('loaded')" onerror="this.style.display='none'">
+      <img id="coverImg" class="cover-img" alt="Prestige Caftan Fes Cover">
 
-      <svg class="cover-svg" viewBox="0 0 486 146" preserveAspectRatio="none" aria-hidden="true">
+      <!-- Saffron & Gold Moroccan Arch Fallback SVG -->
+      <svg id="coverFallbackSvg" class="cover-svg" viewBox="0 0 486 176" preserveAspectRatio="none" aria-hidden="true">
         <defs>
           <linearGradient id="archSaffron" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stop-color="#F58529" stop-opacity="0.16"/>
@@ -1210,24 +1433,26 @@
             <circle cx="13" cy="13" r="1.2" fill="#F3DD9F" fill-opacity="0.22"/>
           </pattern>
         </defs>
-        <rect width="486" height="146" fill="url(#saffronSilk)"/>
-        <path d="M22 146 L22 58 Q22 22 60 22 L172 22 Q243 4 314 22 L426 22 Q464 22 464 58 L464 146"
-          fill="none" stroke="url(#archSaffron)" stroke-width="1.35"/>
-        <path d="M34 146 L34 64 Q34 34 66 34 L180 34 Q243 17 306 34 L420 34 Q452 34 452 64 L452 146"
-          fill="none" stroke="url(#archSaffron)" stroke-width="0.75" stroke-dasharray="4 4"/>
+        <rect width="486" height="176" fill="url(#saffronSilk)"/>
+        <path d="M22 176 L22 68 Q22 26 60 26 L172 26 Q243 6 314 26 L426 26 Q464 26 464 68 L464 176"
+          fill="none" stroke="url(#archSaffron)" stroke-width="1.45"/>
+        <path d="M34 176 L34 74 Q34 38 66 38 L180 38 Q243 20 306 38 L420 38 Q452 38 452 74 L452 176"
+          fill="none" stroke="url(#archSaffron)" stroke-width="0.8" stroke-dasharray="4 4"/>
       </svg>
       <div class="cover-vignette"></div>
     </div>
 
+    <!-- Tasteful Woven Gold & Saffron Sfifa Couture Band -->
+    <div class="sfifa-band" aria-hidden="true"></div>
+
     <div class="hero-body">
-      <!-- 3D EMBOSSED METALLIC 'PC' CREST LOGO (ONLY 3D RELIEF IN PROFILE) -->
+      <!-- 116px 3D Metallic Medallion Logo Frame -->
       <div class="logo-3d-ring">
         <div class="logo-3d-inner">
           <div class="logo-3d-core">
-            <img id="customLogoImg" class="logo-custom-img" alt="Prestige Caftan Fes Logo"
-              onload="this.style.display='block';document.getElementById('logo3dSvg').style.display='none'"
-              onerror="this.style.display='none';document.getElementById('logo3dSvg').style.display='block'">
+            <img id="customLogoImg" class="logo-custom-img" alt="Prestige Caftan Fes Logo">
 
+            <!-- Embedded 3D Embossed 'PC' Crest SVG Fallback -->
             <svg id="logo3dSvg" class="logo-3d-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-label="Prestige Caftan Fes 3D Metallic Crest">
               <defs>
                 <linearGradient id="sFace" x1="8%" y1="0%" x2="92%" y2="100%">
@@ -1246,27 +1471,19 @@
                   <feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#2B1103" flood-opacity="0.42"/>
                 </filter>
               </defs>
-
               <circle cx="80" cy="80" r="74" fill="none" stroke="url(#sFace)" stroke-width="2.2"/>
               <circle cx="80" cy="80" r="68.5" fill="none" stroke="url(#sFace)" stroke-width="1" stroke-dasharray="3.5 3.5"/>
-
-              <!-- 3D Embossed Moroccan Crown -->
               <g filter="url(#sEmboss)">
-                <path d="M80 22 L87.5 36 L101 30 L94.8 46.5 L65.2 46.5 L59 30 L72.5 36 Z"
-                  fill="url(#sDepth)" transform="translate(1.4, 2.2)"/>
-                <path d="M80 22 L87.5 36 L101 30 L94.8 46.5 L65.2 46.5 L59 30 L72.5 36 Z"
-                  fill="url(#sFace)" stroke="#FFF5D6" stroke-width="0.9" stroke-linejoin="round"/>
+                <path d="M80 22 L87.5 36 L101 30 L94.8 46.5 L65.2 46.5 L59 30 L72.5 36 Z" fill="url(#sDepth)" transform="translate(1.4, 2.2)"/>
+                <path d="M80 22 L87.5 36 L101 30 L94.8 46.5 L65.2 46.5 L59 30 L72.5 36 Z" fill="url(#sFace)" stroke="#FFF5D6" stroke-width="0.9" stroke-linejoin="round"/>
                 <circle cx="80" cy="18.5" r="2.6" fill="url(#sFace)"/>
                 <rect x="64.5" y="47.5" width="31" height="3.2" rx="1.6" fill="url(#sFace)"/>
               </g>
-
-              <!-- 3D Extruded 'PC' Monogram -->
               <g filter="url(#sEmboss)">
                 <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="#3D1603" transform="translate(2.4, 3.2)">PC</text>
                 <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="url(#sDepth)" transform="translate(1.2, 1.7)">PC</text>
                 <text x="79" y="106" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="800" font-size="56" letter-spacing="-4" fill="url(#sFace)" stroke="#FFF5D6" stroke-width="0.9">PC</text>
               </g>
-
               <path d="M46 118 H114" stroke="url(#sFace)" stroke-width="1.2" stroke-linecap="round"/>
               <text x="80" y="131" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.8" fill="url(#sFace)">FÈS • MAROC</text>
             </svg>
@@ -1285,21 +1502,29 @@
 
       <p id="dispTagline" class="brand-tagline" data-i18n="tagline"></p>
 
+      <div class="ornament-divider" aria-hidden="true">
+        <span class="ornament-line"></span>
+        <span class="ornament-gem"></span>
+        <span class="ornament-line"></span>
+      </div>
+
+      <!-- 3-Item Trust Strip -->
       <div class="trust-strip">
         <div class="trust-item">
-          <span class="trust-ic">🏛️</span>
+          <span class="trust-ic">🏭</span>
           <span class="trust-lbl" data-i18n="tr_1"></span>
         </div>
         <div class="trust-item">
-          <span class="trust-ic">🪡</span>
+          <span class="trust-ic">🏛️</span>
           <span class="trust-lbl" data-i18n="tr_2"></span>
         </div>
         <div class="trust-item">
-          <span class="trust-ic">✈️</span>
+          <span class="trust-ic">🌍</span>
           <span class="trust-lbl" data-i18n="tr_3"></span>
         </div>
       </div>
 
+      <!-- Primary CTA: Save Contact (vCard) -->
       <button type="button" class="btn btn-primary" onclick="downloadVCard()">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
@@ -1309,10 +1534,11 @@
         <span data-i18n="cta_save"></span>
       </button>
 
+      <!-- 3-Button Action Row: WhatsApp (Official Icon), Call, Share -->
       <div class="action-3row">
         <button type="button" class="btn btn-wa" onclick="openModal('waModal')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/>
+          <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+            <path d="M16 3C8.83 3 3 8.83 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.71-1.76A12.92 12.92 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm7.58 18.37c-.32.9-1.88 1.72-2.6 1.83-.66.1-1.51.14-2.44-.15-.56-.18-1.29-.42-2.21-.82-3.88-1.68-6.41-5.6-6.6-5.86-.19-.26-1.57-2.09-1.57-3.99 0-1.9.99-2.83 1.35-3.22.35-.39.77-.49 1.03-.49h.74c.24 0 .56-.09.88.67.32.77 1.1 2.68 1.2 2.88.1.19.16.42.03.68-.13.26-.19.42-.39.64-.19.23-.41.5-.58.68-.19.19-.39.4-.17.79.23.39 1 1.65 2.15 2.67 1.48 1.32 2.72 1.73 3.11 1.92.39.19.61.16.84-.1.23-.26.97-1.13 1.22-1.52.26-.39.52-.32.87-.19.35.13 2.26 1.06 2.64 1.26.39.19.64.29.74.45.1.16.1.94-.22 1.84z"/>
           </svg>
           <span data-i18n="cta_wa"></span>
         </button>
@@ -1336,7 +1562,17 @@
         </button>
       </div>
 
-      <!-- Clean Non-Overlapping Instagram & TikTok Cards (Zero Follower Numbers) -->
+      <!-- Quick Priority Row: Direct GPS Boutiques & 5★ Google Reviews -->
+      <div class="priority-row">
+        <button type="button" class="priority-pill" onclick="switchTab('boutiques', true)">
+          <span data-i18n="prio_gps"></span>
+        </button>
+        <button type="button" class="priority-pill rev-pill" onclick="jumpToReviews()">
+          <span data-i18n="prio_rev"></span>
+        </button>
+      </div>
+
+      <!-- Clean 2-Column Social Cards (Zero Follower Counts) -->
       <div class="social-grid">
         <a id="igLink" href="https://www.instagram.com/prestige_caftan_fes/" target="_blank" rel="noopener" class="social-pill">
           <div class="soc-icon-box ig">
@@ -1387,7 +1623,7 @@
     </button>
   </nav>
 
-  <!-- ==================== TAB 1: COLLECTIONS & SERVICES ==================== -->
+  <!-- ==================== TAB 1: COLLECTIONS & FACTORY ==================== -->
   <section id="panel-collections" class="tab-panel active" role="tabpanel">
     <div class="sec-card surface-card">
       <div class="sec-head">
@@ -1399,6 +1635,20 @@
 
       <div class="quote-card">
         <p data-i18n="quote_text"></p>
+      </div>
+
+      <!-- Concise Own Factory in Fes Highlight Banner -->
+      <div class="factory-banner">
+        <div class="factory-head">
+          <span style="font-size:17px;line-height:1">🏭</span>
+          <h3 class="factory-title" data-i18n="fac_title"></h3>
+        </div>
+        <p class="factory-desc" data-i18n="fac_desc"></p>
+        <div class="factory-pills">
+          <span class="fac-pill" data-i18n="fac_p1"></span>
+          <span class="fac-pill" data-i18n="fac_p2"></span>
+          <span class="fac-pill" data-i18n="fac_p3"></span>
+        </div>
       </div>
 
       <h3 class="guar-title"><span>✦</span><span data-i18n="guar_title"></span></h3>
@@ -1473,7 +1723,7 @@
     </div>
   </section>
 
-  <!-- ==================== TAB 2: TWO BOUTIQUES IN FES ==================== -->
+  <!-- ==================== TAB 2: TWO BOUTIQUES IN FES & GOOGLE REVIEWS ==================== -->
   <section id="panel-boutiques" class="tab-panel" role="tabpanel">
     <div class="sec-card surface-card">
       <div class="sec-head">
@@ -1511,7 +1761,8 @@
         </article>
       </div>
 
-      <div class="rev-banner">
+      <!-- Dedicated 5★ Google Reviews Banner -->
+      <div id="reviewsAnchor" class="rev-banner">
         <div class="rev-stars">★★★★★</div>
         <h3 data-i18n="rev_title"></h3>
         <p data-i18n="rev_desc"></p>
@@ -1523,7 +1774,7 @@
     </div>
   </section>
 
-  <!-- ==================== TAB 3: ORDERS & WORLDWIDE SHIPPING ==================== -->
+  <!-- ==================== TAB 3: ORDERS & LOCAL / WORLDWIDE SHIPPING ==================== -->
   <section id="panel-shipping" class="tab-panel" role="tabpanel">
     <div class="sec-card surface-card">
       <div class="sec-head">
@@ -1574,17 +1825,21 @@
       </div>
 
       <button type="button" class="btn btn-wa" style="width:100%;min-height:48px;font-size:13.5px" onclick="openModal('waModal')">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/>
+        <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path d="M16 3C8.83 3 3 8.83 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.71-1.76A12.92 12.92 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm7.58 18.37c-.32.9-1.88 1.72-2.6 1.83-.66.1-1.51.14-2.44-.15-.56-.18-1.29-.42-2.21-.82-3.88-1.68-6.41-5.6-6.6-5.86-.19-.26-1.57-2.09-1.57-3.99 0-1.9.99-2.83 1.35-3.22.35-.39.77-.49 1.03-.49h.74c.24 0 .56-.09.88.67.32.77 1.1 2.68 1.2 2.88.1.19.16.42.03.68-.13.26-.19.42-.39.64-.19.23-.41.5-.58.68-.19.19-.39.4-.17.79.23.39 1 1.65 2.15 2.67 1.48 1.32 2.72 1.73 3.11 1.92.39.19.61.16.84-.1.23-.26.97-1.13 1.22-1.52.26-.39.52-.32.87-.19.35.13 2.26 1.06 2.64 1.26.39.19.64.29.74.45.1.16.1.94-.22 1.84z"/>
         </svg>
         <span data-i18n="ship_cta"></span>
       </button>
     </div>
   </section>
 
+  <!-- Footer + Discreet Client Admin Lock Button -->
   <footer class="footer">
-    © <span id="yr">2026</span> Prestige Caftan Fes • Powered by
-    <a href="https://cartepro414-alt.github.io/cartepro-maroc/" target="_blank" rel="noopener">CartePro Maroc</a>
+    <div class="footer-copy">
+      © <span id="yr">2026</span> Prestige Caftan Fes • Powered by
+      <a href="https://cartepro414-alt.github.io/cartepro-maroc/" target="_blank" rel="noopener">CartePro Maroc</a>
+    </div>
+    <button type="button" class="admin-lock-btn" onclick="openAdminModal()" title="Client CMS Admin" aria-label="Client CMS Admin">🔒</button>
   </footer>
 </div>
 
@@ -1600,8 +1855,8 @@
   </a>
 
   <button type="button" class="dk-btn dk-wa" onclick="openModal('waModal')">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-      <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/>
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C8.83 3 3 8.83 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.71-1.76A12.92 12.92 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm7.58 18.37c-.32.9-1.88 1.72-2.6 1.83-.66.1-1.51.14-2.44-.15-.56-.18-1.29-.42-2.21-.82-3.88-1.68-6.41-5.6-6.6-5.86-.19-.26-1.57-2.09-1.57-3.99 0-1.9.99-2.83 1.35-3.22.35-.39.77-.49 1.03-.49h.74c.24 0 .56-.09.88.67.32.77 1.1 2.68 1.2 2.88.1.19.16.42.03.68-.13.26-.19.42-.39.64-.19.23-.41.5-.58.68-.19.19-.39.4-.17.79.23.39 1 1.65 2.15 2.67 1.48 1.32 2.72 1.73 3.11 1.92.39.19.61.16.84-.1.23-.26.97-1.13 1.22-1.52.26-.39.52-.32.87-.19.35.13 2.26 1.06 2.64 1.26.39.19.64.29.74.45.1.16.1.94-.22 1.84z"/>
     </svg>
     <span>WhatsApp</span>
   </button>
@@ -1647,8 +1902,8 @@
         <input id="mName" type="text" required class="field-in" placeholder="...">
       </div>
       <button type="submit" class="btn btn-wa" style="width:100%;min-height:46px;font-size:13.2px">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/>
+        <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path d="M16 3C8.83 3 3 8.83 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.71-1.76A12.92 12.92 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm7.58 18.37c-.32.9-1.88 1.72-2.6 1.83-.66.1-1.51.14-2.44-.15-.56-.18-1.29-.42-2.21-.82-3.88-1.68-6.41-5.6-6.6-5.86-.19-.26-1.57-2.09-1.57-3.99 0-1.9.99-2.83 1.35-3.22.35-.39.77-.49 1.03-.49h.74c.24 0 .56-.09.88.67.32.77 1.1 2.68 1.2 2.88.1.19.16.42.03.68-.13.26-.19.42-.39.64-.19.23-.41.5-.58.68-.19.19-.39.4-.17.79.23.39 1 1.65 2.15 2.67 1.48 1.32 2.72 1.73 3.11 1.92.39.19.61.16.84-.1.23-.26.97-1.13 1.22-1.52.26-.39.52-.32.87-.19.35.13 2.26 1.06 2.64 1.26.39.19.64.29.74.45.1.16.1.94-.22 1.84z"/>
         </svg>
         <span data-i18n="wm_submit"></span>
       </button>
@@ -1677,13 +1932,95 @@
   </div>
 </div>
 
+<!-- =================================================================
+     7. PIN-PROTECTED CLIENT ADMIN CMS MODAL (GOOGLE APPS SCRIPT)
+     ================================================================= -->
+<div id="adminModal" class="modal-bg" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button type="button" class="modal-close" onclick="closeModal('adminModal')" aria-label="Close">✕</button>
+    <h3 class="modal-title">⚙️ لوحة تعديل البروفايل (Admin CMS)</h3>
+    <p class="modal-sub">تحديث فوري للنصوص، الصور، والرمز السري مباشرة إلى Google Sheets</p>
+
+    <div id="adminError" class="admin-err"></div>
+
+    <!-- Step 1: PIN Entry -->
+    <form id="adminPinForm" onsubmit="unlockAdmin(event)">
+      <div class="field-grp">
+        <label for="pinInput" class="field-lbl">الرمز السري (PIN):</label>
+        <input id="pinInput" type="password" inputmode="numeric" required class="field-in" placeholder="••••">
+      </div>
+      <button type="submit" class="btn btn-primary" style="margin-bottom:0">دخول إلى التعديل 🔓</button>
+    </form>
+
+    <!-- Step 2: Full Client Editor -->
+    <form id="adminEditForm" style="display:none" onsubmit="saveAdminUpdates(event)">
+      <div class="upload-grid">
+        <label class="upload-box">
+          🖼️ تغيير اللوغو
+          <span id="logoUpHint" class="upload-status">اختر صورة</span>
+          <input type="file" accept="image/*" onchange="prepareUploadImage(this, 'logoUrl', 'logoUpHint')">
+        </label>
+        <label class="upload-box">
+          🏞️ تغيير الغلاف
+          <span id="coverUpHint" class="upload-status">اختر صورة</span>
+          <input type="file" accept="image/*" onchange="prepareUploadImage(this, 'coverUrl', 'coverUpHint')">
+        </label>
+      </div>
+
+      <div class="field-grp">
+        <label for="edName" class="field-lbl">اسم الدار:</label>
+        <input id="edName" type="text" class="field-in">
+      </div>
+      <div class="field-grp">
+        <label for="edTagline" class="field-lbl">العبارة التعريفية (Tagline):</label>
+        <input id="edTagline" type="text" class="field-in">
+      </div>
+      <div class="field-grp">
+        <label for="edBio" class="field-lbl">النبذة التعريفية:</label>
+        <textarea id="edBio" class="field-in"></textarea>
+      </div>
+      <div class="field-grp">
+        <label for="edPhone" class="field-lbl">رقم الهاتف / واتساب:</label>
+        <input id="edPhone" type="text" class="field-in" dir="ltr">
+      </div>
+      <div class="field-grp">
+        <label for="edAddr1" class="field-lbl">عنوان الفرع 1 (فاس الجديد):</label>
+        <input id="edAddr1" type="text" class="field-in">
+      </div>
+      <div class="field-grp">
+        <label for="edHours1" class="field-lbl">أوقات الفرع 1 (اختياري):</label>
+        <input id="edHours1" type="text" class="field-in">
+      </div>
+      <div class="field-grp">
+        <label for="edAddr2" class="field-lbl">عنوان الفرع 2 (طريق عين الشقف):</label>
+        <input id="edAddr2" type="text" class="field-in">
+      </div>
+      <div class="field-grp">
+        <label for="edHours2" class="field-lbl">أوقات الفرع 2 (اختياري):</label>
+        <input id="edHours2" type="text" class="field-in">
+      </div>
+      <div class="field-grp">
+        <label for="edShipping" class="field-lbl">نص الشحن والتوصيل:</label>
+        <input id="edShipping" type="text" class="field-in">
+      </div>
+      <div class="field-grp">
+        <label for="edNewPin" class="field-lbl">تغيير الرمز السري (اختياري — 4 أرقام على الأقل):</label>
+        <input id="edNewPin" type="password" inputmode="numeric" minlength="4" class="field-in" placeholder="اتركه فارغاً للإبقاء على الحالي">
+      </div>
+
+      <button id="saveAdminBtn" type="submit" class="btn btn-primary" style="margin-bottom:0">حفظ التعديلات في Google Sheets ✓</button>
+    </form>
+  </div>
+</div>
+
 <div id="toastBar" class="toast" role="status" aria-live="polite"></div>
 
 <script>
 /* =====================================================================
-   GOOGLE SHEETS VERTICAL CSV SYNC (CLIENT SELF-MANAGEMENT)
+   BACKEND ENDPOINTS — GOOGLE SHEETS CSV + GOOGLE APPS SCRIPT CMS
    ===================================================================== */
 const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ6-tAn8WCpjPVWyUe9gUmb0aI9bvbkXr7HccuCt3OflpbMJujST0hTnCd3Y4HoUCbfkMTmR3iS1y-n/pub?gid=0&single=true&output=csv";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzni23ttvDf715UrNOfCIM2i5oUmWUxidxNv9K1OVssyfbjtVn11MxWd2Jou-63WAA/exec";
 
 const CONFIG = {
   name: "Prestige Caftan Fes",
@@ -1712,25 +2049,37 @@ const CONFIG = {
 };
 
 let currentLang = "ar";
+let adminPinSession = "";
+let pendingUpload = null;
 
+/* =====================================================================
+   TRILINGUAL DICTIONARY (AR / FR / EN)
+   ===================================================================== */
 const I18N = {
   ar: {
-    tagline: "الأناقة المغربية الأصيلة — البيع بالجملة والتقسيط",
-    tr_1: "2 فروع بفاس",
-    tr_2: "صنعة فاسية 100%",
-    tr_3: "توصيل عالمي",
+    tagline: "الأناقة المغربية الأصيلة — مصنع ودار أزياء بالجملة والتقسيط",
+    tr_1: "مصنع خاص بفاس",
+    tr_2: "2 فروع بفاس",
+    tr_3: "توصيل محلي وعالمي",
     cta_save: "حفظ جهة الاتصال (vCard)",
     cta_wa: "واتساب",
     cta_call: "اتصال",
     cta_share: "مشاركة",
+    prio_gps: "📍 فروعنا (GPS)",
+    prio_rev: "★ تقييمات غوغل 5★",
     soc_sub: "تابع أحدث الموديلات",
-    tab_1: "التشكيلات والخدمات",
+    tab_1: "التشكيلات والمصنع",
     tab_2: "فروعنا في فاس",
     tab_3: "الطلب والشحن",
-    sec1_title: "التشكيلات والخدمات",
+    sec1_title: "التشكيلات والمصنع",
     sec1_sub: "فخامة الصنعة الفاسية",
-    bio: "ترحب بكم دار Prestige Caftan Fes في عالم الأزياء التقليدية المغربية الراقية. نقدم لكم تشكيلات متجددة تجمع بين عراقة التطريز الفاسي ولمسة العصرنة، بخامات مختارة بعناية وجودة عالية تلبي ذوق زبنائنا داخل المغرب وخارجه.",
+    bio: "ترحب بكم دار ومصنع Prestige Caftan Fes في عالم الأزياء التقليدية المغربية الراقية. نقدم لكم تشكيلات متجددة تجمع بين عراقة التطريز الفاسي ولمسة العصرنة، بخامات مختارة بعناية وجودة عالية تلبي ذوق زبنائنا داخل المغرب وخارجه.",
     quote_text: "« حيث تلتقي عراقة التطريز الفاسي بفخامة الأزياء المغربية المعاصرة »",
+    fac_title: "مصنعنا الخاص بفاس — إنتاج من الصفر وبأي كمية",
+    fac_desc: "تصنيع متكامل داخل ورشتنا بأمهر المعلمين لتلبية طلبيات العرائس، المحلات، والتجار بأثمنة المصنع المباشرة.",
+    fac_p1: "إنتاج من الصفر",
+    fac_p2: "أي كمية",
+    fac_p3: "جملة وتقسيط",
     guar_title: "لماذا يختارنا عشاق القفطان المغربي؟",
     g1: "أثواب فاخرة منتقاة بعناية",
     g2: "خياطة وتطريز فاسي أصيل",
@@ -1749,8 +2098,8 @@ const I18N = {
     cat5_fab: "قطع حصرية • إطلالة ملكية",
     cat5_d: "إبداعات فاخرة مصممة خصيصاً للعرائس وضيوف الشرف لتتألقي بإطلالة ملكية تخطف الأنظار.",
     cat4_t: "البيع بالجملة للمحلات والتجار",
-    cat4_fab: "أثمنة تفضيلية • تشكيلات متجددة",
-    cat4_d: "تزويد المحلات والتجار داخل المغرب وخارجه بأثمنة تفضيلية وتشكيلات حصرية متجددة باستمرار.",
+    cat4_fab: "أثمنة المصنع • تشكيلات متجددة",
+    cat4_d: "تزويد المحلات والتجار داخل المغرب وخارجه بأثمنة تفضيلية وإنتاج أي كمية مطلوبة مباشرة من المصنع.",
     btn_inquire: "استفسر عبر واتساب ←",
     sec2_title: "فروعنا في فاس",
     sec2_sub: "فرعان في خدمتكم",
@@ -1765,14 +2114,14 @@ const I18N = {
     rev_desc: "زرتم أحد فرعينا في فاس وأعجبتكم تشكيلاتنا وخدمتنا؟ اتركوا لنا تقييم 5 نجوم على خرائط غوغل بضغطة زر.",
     rev_b1: "★ تقييم فرع فاس الجديد",
     rev_b2: "★ تقييم فرع عين الشقف",
-    sec3_title: "الطلب والشحن الدولي",
+    sec3_title: "الطلب والشحن المحلي والدولي",
     sec3_sub: "داخل المغرب والعالم",
     st1_t: "1. اختيار الموديل عبر إنستغرام أو تيك توك",
     st1_d: "تصفّح أحدث تشكيلاتنا المنشورة يومياً واختر القفطان أو التكشيطة التي تناسب ذوقك.",
     st2_t: "2. تأكيد المقاس والتفاصيل عبر واتساب",
     st2_d: "أرسل لنا صورة الموديل والمقاس المطلوب عبر واتساب لتأكيد التوفر والثمن (تقسيط أو جملة).",
     st3_t: "3. الشحن السريع والآمن",
-    st3_d: "تُجهَّز طلبيتك بعناية وتُشحن بأمان وسرعة مع تتبع مستمر حتى باب منزلك أو محلك.",
+    st3_d: "تُجهَّز طلبيتك بعناية وتُشحن بأمان وسرعة مع تتبع مستمر حتى باب منزلك أو محلك.",
     cov_ma_t: "جميع مدن المغرب",
     cov_ma_d: "توصيل سريع خلال 24 إلى 48 ساعة",
     cov_int_t: "الشحن الدولي",
@@ -1791,10 +2140,10 @@ const I18N = {
     wm_submit: "إرسال عبر واتساب الآن",
     wm_intents: [
       "كتالوج العرائس والمناسبات",
-      "أثمنة الجملة للمحلات",
+      "إنتاج المصنع وأثمنة الجملة للمحلات",
       "شراء بالتقسيط",
       "حجز موعد بالمحل",
-      "شحن دولي"
+      "شحن محلي أو دولي"
     ],
     wm_branches: [
       "فرع فاس الجديد — Grand Boulevard",
@@ -1806,25 +2155,33 @@ const I18N = {
     qr_share: "مشاركة الرابط",
     qr_copy: "نسخ الرابط",
     toast_vcard: "✓ تم حفظ جهة اتصال Prestige Caftan Fes بنجاح",
-    toast_copy: "✓ تم نسخ رابط البروفايل بنجاح"
+    toast_copy: "✓ تم نسخ رابط البروفايل بنجاح",
+    toast_saved: "✓ تم حفظ التعديلات بنجاح في Google Sheets"
   },
   fr: {
-    tagline: "L'Élégance Marocaine — Vente en Gros & Détail",
-    tr_1: "2 Boutiques à Fès",
-    tr_2: "Savoir-faire Fassi",
-    tr_3: "Livraison Mondiale",
+    tagline: "L'Élégance Marocaine — Manufacture, Gros & Détail",
+    tr_1: "Usine & Atelier",
+    tr_2: "2 Boutiques Fès",
+    tr_3: "Maroc & Monde",
     cta_save: "Enregistrer le Contact (vCard)",
     cta_wa: "WhatsApp",
     cta_call: "Appeler",
     cta_share: "Partager",
+    prio_gps: "📍 Boutiques (GPS)",
+    prio_rev: "★ Avis Google 5★",
     soc_sub: "Nos nouveautés",
-    tab_1: "Collections",
+    tab_1: "Collections & Usine",
     tab_2: "Nos Boutiques",
     tab_3: "Livraison",
-    sec1_title: "Collections & Services",
+    sec1_title: "Collections & Manufacture",
     sec1_sub: "Haute Couture Fassi",
-    bio: "Prestige Caftan Fes vous ouvre les portes de la haute couture traditionnelle marocaine. Nous proposons des collections renouvelées alliant authenticité de la broderie fassie et élégance moderne, pour notre clientèle au Maroc et à l'étranger.",
+    bio: "La maison et manufacture Prestige Caftan Fes vous ouvre les portes de la haute couture traditionnelle marocaine. Nous créons des collections alliant authenticité de la broderie fassie et élégance moderne, pour notre clientèle au Maroc et à l'étranger.",
     quote_text: "« Là où l'authenticité de la broderie de Fès rencontre l'élégance contemporaine »",
+    fac_title: "Notre Propre Usine à Fès — Production de A à Z",
+    fac_desc: "Confection complète par nos maâlems pour les boutiques, revendeurs et particuliers, en toute quantité.",
+    fac_p1: "Production A à Z",
+    fac_p2: "Toute quantité",
+    fac_p3: "Gros & Détail",
     guar_title: "Pourquoi choisir Prestige Caftan Fes ?",
     g1: "Tissus nobles sélectionnés",
     g2: "Broderie & couture fassie",
@@ -1843,8 +2200,8 @@ const I18N = {
     cat5_fab: "Pièces d'exception • Allure Royale",
     cat5_d: "Sélection exclusive dédiée aux mariées et invitées d'honneur pour une élégance inoubliable.",
     cat4_t: "Vente en Gros pour Boutiques",
-    cat4_fab: "Tarifs B2B • Nouveautés",
-    cat4_d: "Approvisionnement dédié aux boutiques et revendeurs au Maroc et à l'international.",
+    cat4_fab: "Prix Usine • Nouveautés",
+    cat4_d: "Approvisionnement direct manufacture pour boutiques et revendeurs au Maroc et à l'international.",
     btn_inquire: "Demander sur WhatsApp →",
     sec2_title: "Nos 2 Boutiques à Fès",
     sec2_sub: "2 Adresses",
@@ -1885,10 +2242,10 @@ const I18N = {
     wm_submit: "Envoyer sur WhatsApp",
     wm_intents: [
       "Catalogue Mariée & Cérémonies",
-      "Tarifs en Gros (Boutiques)",
+      "Production Usine & Tarifs Gros (B2B)",
       "Achat au Détail",
       "Rendez-vous en Boutique",
-      "Livraison Internationale"
+      "Livraison Maroc / Internationale"
     ],
     wm_branches: [
       "Boutique Fès Jdid — Grand Boulevard",
@@ -1900,25 +2257,33 @@ const I18N = {
     qr_share: "Partager",
     qr_copy: "Copier le lien",
     toast_vcard: "✓ Contact Prestige Caftan Fes enregistré !",
-    toast_copy: "✓ Lien copié avec succès"
+    toast_copy: "✓ Lien copié avec succès",
+    toast_saved: "✓ Modifications enregistrées sur Google Sheets"
   },
   en: {
-    tagline: "Authentic Moroccan Elegance — Wholesale & Retail",
-    tr_1: "2 Boutiques in Fès",
-    tr_2: "Fès Craftsmanship",
-    tr_3: "Worldwide Shipping",
+    tagline: "Authentic Moroccan Elegance — Factory, Wholesale & Retail",
+    tr_1: "Own Fes Factory",
+    tr_2: "2 Fes Boutiques",
+    tr_3: "Local & Global",
     cta_save: "Save Contact (vCard)",
     cta_wa: "WhatsApp",
     cta_call: "Call",
     cta_share: "Share",
+    prio_gps: "📍 Boutiques (GPS)",
+    prio_rev: "★ Google Reviews 5★",
     soc_sub: "Latest styles",
-    tab_1: "Collections",
+    tab_1: "Collections & Factory",
     tab_2: "2 Boutiques",
     tab_3: "Shipping",
-    sec1_title: "Collections & Services",
+    sec1_title: "Collections & Factory",
     sec1_sub: "Fès Haute Couture",
-    bio: "Prestige Caftan Fes welcomes you to refined Moroccan traditional couture. We curate fresh collections blending authentic Fassi embroidery with modern grace for retail and wholesale clients across Morocco and worldwide.",
+    bio: "Prestige Caftan Fes couture house and factory welcomes you to refined Moroccan traditional fashion. We craft fresh collections blending authentic Fassi embroidery with modern grace for retail and wholesale clients across Morocco and worldwide.",
     quote_text: "“Where authentic Fassi embroidery meets contemporary Moroccan luxury”",
+    fac_title: "Our Own Factory in Fes — Made from Scratch",
+    fac_desc: "End-to-end production by master Fassi artisans fulfilling bespoke retail and wholesale orders in any volume.",
+    fac_p1: "From Scratch",
+    fac_p2: "Any Quantity",
+    fac_p3: "Wholesale & Retail",
     guar_title: "Why Moroccan Caftan Lovers Choose Us",
     g1: "Curated luxury fabrics",
     g2: "Authentic Fassi handwork",
@@ -1937,8 +2302,8 @@ const I18N = {
     cat5_fab: "Exclusive Pieces • Royal Presence",
     cat5_d: "Bespoke luxury creations tailored for brides and honored guests seeking a royal silhouette.",
     cat4_t: "Wholesale for Boutiques",
-    cat4_fab: "B2B Pricing • New Arrivals",
-    cat4_d: "Dedicated wholesale supply and competitive pricing for boutiques across Morocco and abroad.",
+    cat4_fab: "Factory Direct • New Arrivals",
+    cat4_d: "Direct factory wholesale supply and competitive pricing for boutiques across Morocco and abroad.",
     btn_inquire: "Inquire on WhatsApp →",
     sec2_title: "Our 2 Boutiques in Fès",
     sec2_sub: "2 Locations",
@@ -1979,10 +2344,10 @@ const I18N = {
     wm_submit: "Send on WhatsApp",
     wm_intents: [
       "Bridal & Occasions Catalog",
-      "Wholesale Pricing (Boutiques)",
+      "Factory Production & Wholesale Pricing",
       "Retail Purchase",
       "In-Store Appointment",
-      "Worldwide Shipping"
+      "Local / Worldwide Shipping"
     ],
     wm_branches: [
       "Fès Jdid — Grand Boulevard",
@@ -1994,9 +2359,99 @@ const I18N = {
     qr_share: "Share Link",
     qr_copy: "Copy Link",
     toast_vcard: "✓ Prestige Caftan Fes contact saved!",
-    toast_copy: "✓ Profile link copied"
+    toast_copy: "✓ Profile link copied",
+    toast_saved: "✓ Changes saved to Google Sheets"
   }
 };
+
+/* =====================================================================
+   SMART MULTI-FORMAT ASSET PROBER (CLOUD + LOCAL + FALLBACKS)
+   ===================================================================== */
+function resolveImageUrl(rawUrl) {
+  if (!rawUrl) return "";
+  const url = rawUrl.trim();
+  const fileMatch = url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
+  if (fileMatch && fileMatch[1]) {
+    return "https://lh3.googleusercontent.com/d/" + fileMatch[1];
+  }
+  const idMatch = url.match(/drive\.google\.com\/(?:open|uc)\?.*id=([a-zA-Z0-9_-]+)/);
+  if (idMatch && idMatch[1]) {
+    return "https://lh3.googleusercontent.com/d/" + idMatch[1];
+  }
+  return url;
+}
+
+function loadSmartImage(imgId, fallbackId, candidates) {
+  const img = document.getElementById(imgId);
+  const fallback = document.getElementById(fallbackId);
+  const list = candidates.filter(Boolean);
+  let idx = 0;
+
+  function tryNext() {
+    if (idx >= list.length) {
+      img.style.display = "none";
+      if (fallback) fallback.style.display = "block";
+      return;
+    }
+    const src = list[idx++];
+    const probe = new Image();
+    probe.onload = function () {
+      img.src = src;
+      img.style.display = "block";
+      if (fallback) fallback.style.display = "none";
+    };
+    probe.onerror = tryNext;
+    probe.src = src;
+  }
+  tryNext();
+}
+
+function detectLocalLuxuryBg() {
+  const bgLayer = document.getElementById("luxuryBgLayer");
+  const candidates = ["./bg.jpg", "./bg.jpeg", "./bg.png", "./bg.webp"];
+  let idx = 0;
+
+  function tryNextBg() {
+    if (idx >= candidates.length) return;
+    const src = candidates[idx++];
+    const probe = new Image();
+    probe.onload = function () {
+      bgLayer.style.backgroundImage = `url('${src}')`;
+      bgLayer.classList.add("has-texture");
+    };
+    probe.onerror = tryNextBg;
+    probe.src = src;
+  }
+  tryNextBg();
+}
+
+function refreshMediaAssets() {
+  loadSmartImage("coverImg", "coverFallbackSvg", [
+    resolveImageUrl(CONFIG.coverUrl),
+    "./cover.jpg",
+    "./cover.jpeg",
+    "./cover.png",
+    "./cover.webp"
+  ]);
+
+  loadSmartImage("customLogoImg", "logo3dSvg", [
+    resolveImageUrl(CONFIG.logoUrl),
+    "./logo.png",
+    "./logo.jpg",
+    "./logo.jpeg",
+    "./logo.webp"
+  ]);
+}
+
+/* =====================================================================
+   MULTILINGUAL RENDERING & AUTO-TRANSLATED GOOGLE SHEETS KEYS
+   ===================================================================== */
+function getSheetTranslated(baseKey) {
+  if (currentLang === "fr" && CONFIG[baseKey + "_fr"]) return CONFIG[baseKey + "_fr"];
+  if (currentLang === "en" && CONFIG[baseKey + "_en"]) return CONFIG[baseKey + "_en"];
+  if (currentLang === "ar" && CONFIG[baseKey]) return CONFIG[baseKey];
+  return "";
+}
 
 function setLanguage(lang) {
   if (!I18N[lang]) return;
@@ -2026,6 +2481,50 @@ function setLanguage(lang) {
   updateLiveStatus();
 }
 
+function applyConfig(c) {
+  if (c.name) {
+    document.getElementById("dispName").textContent = c.name;
+    document.getElementById("topBrandName").textContent = c.name;
+  }
+  if (c.phone) {
+    const normalizedPhone = c.phone.trim().startsWith("+") ? c.phone.trim() : "+" + c.phone.trim();
+    document.getElementById("heroCallBtn").href = "tel:" + normalizedPhone;
+    document.getElementById("dockCall").href = "tel:" + normalizedPhone;
+  }
+  if (c.ig) document.getElementById("igLink").href = c.ig;
+  if (c.tt) document.getElementById("ttLink").href = c.tt;
+  if (c.addr1) document.getElementById("dispAddr1").textContent = "📍 " + c.addr1;
+  if (c.addr2) document.getElementById("dispAddr2").textContent = "📍 " + c.addr2;
+
+  const mapFields = [
+    ["tagline", "dispTagline"],
+    ["bio", "dispBio"],
+    ["cat1_title", "cat1Title"],
+    ["cat1_desc", "cat1Desc"],
+    ["cat2_title", "cat2Title"],
+    ["cat2_desc", "cat2Desc"],
+    ["cat3_title", "cat3Title"],
+    ["cat3_desc", "cat3Desc"],
+    ["cat4_title", "cat4Title"],
+    ["cat4_desc", "cat4Desc"],
+    ["shipping_text", "dispShippingText"],
+    ["hours1", "dispHours1"],
+    ["hours2", "dispHours2"]
+  ];
+
+  mapFields.forEach(([key, elId]) => {
+    const val = getSheetTranslated(key);
+    if (val) {
+      document.getElementById(elId).textContent = val;
+    }
+  });
+
+  refreshMediaAssets();
+}
+
+/* =====================================================================
+   THEME, TABS, LIVE MOROCCO STATUS & PRIORITY SCROLLING
+   ===================================================================== */
 function toggleTheme() {
   const isDark = document.body.classList.toggle("theme-dark");
   document.getElementById("iconSun").style.display = isDark ? "none" : "block";
@@ -2045,6 +2544,14 @@ function switchTab(tabKey, scrollToTabs = false) {
     const anchor = document.getElementById("tabsAnchor");
     if (anchor) anchor.scrollIntoView({ behavior: "smooth", block: "start" });
   }
+}
+
+function jumpToReviews() {
+  switchTab("boutiques", false);
+  setTimeout(() => {
+    const rev = document.getElementById("reviewsAnchor");
+    if (rev) rev.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, 60);
 }
 
 function updateLiveStatus() {
@@ -2085,6 +2592,13 @@ function updateLiveStatus() {
   paintBadge("status-b2", b2Open);
 }
 
+/* =====================================================================
+   WHATSAPP, VCARD, SHARE, MODALS & TOAST
+   ===================================================================== */
+function getWaNumber() {
+  return (CONFIG.wa || CONFIG.phone || "212602617073").replace(/[^\d]/g, "");
+}
+
 function inquireCollection(titleId) {
   const el = document.getElementById(titleId);
   const title = el ? el.textContent.trim() : "";
@@ -2093,7 +2607,7 @@ function inquireCollection(titleId) {
     : currentLang === "fr"
     ? `Bonjour Prestige Caftan Fes,\nJe souhaite me renseigner sur : *${title}*.\nPourriez-vous m'envoyer les modèles disponibles ?`
     : `Hello Prestige Caftan Fes,\nI would like to inquire about: *${title}*.\nCould you please share available designs and pricing?`;
-  window.open(`https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  window.open(`https://wa.me/${getWaNumber()}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
 }
 
 function submitWhatsApp(e) {
@@ -2106,22 +2620,23 @@ function submitWhatsApp(e) {
     : currentLang === "fr"
     ? `Bonjour Prestige Caftan Fes,\n• Nom : ${name}\n• Demande : ${intent}\n• Boutique / Livraison : ${branch}`
     : `Hello Prestige Caftan Fes,\n• Name: ${name}\n• Purpose: ${intent}\n• Branch / Shipping: ${branch}`;
-  window.open(`https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  window.open(`https://wa.me/${getWaNumber()}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
   closeModal("waModal");
 }
 
 function downloadVCard() {
+  const phone = CONFIG.phone.startsWith("+") ? CONFIG.phone : "+" + CONFIG.phone;
   const vc = [
     "BEGIN:VCARD",
     "VERSION:3.0",
     "N:;Prestige Caftan Fes;;;",
     "FN:" + CONFIG.name,
     "ORG:" + CONFIG.name,
-    "TITLE:Moroccan Caftan, Takchita & Djellaba — Wholesale & Retail",
-    "TEL;TYPE=CELL,VOICE,PREF:" + CONFIG.phone,
+    "TITLE:Moroccan Caftan House & Factory — Wholesale & Retail",
+    "TEL;TYPE=CELL,VOICE,PREF:" + phone,
     "ADR;TYPE=WORK:;;" + CONFIG.addr1 + ";Fes;;;Morocco",
     "URL:" + CONFIG.url,
-    "NOTE:Boutique 1: " + CONFIG.addr1 + " | Boutique 2: " + CONFIG.addr2 + " | Instagram & TikTok: @prestige_caftan_fes",
+    "NOTE:Factory & Boutiques in Fes | Boutique 1: " + CONFIG.addr1 + " | Boutique 2: " + CONFIG.addr2 + " | IG & TikTok: @prestige_caftan_fes",
     "END:VCARD"
   ].join("\r\n");
 
@@ -2178,100 +2693,27 @@ function showToast(msg) {
   toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
 }
 
-function resolveImageUrl(rawUrl) {
-  if (!rawUrl) return "";
-  const url = rawUrl.trim();
-  const fileMatch = url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
-  if (fileMatch && fileMatch[1]) {
-    return "https://lh3.googleusercontent.com/d/" + fileMatch[1];
-  }
-  const idMatch = url.match(/drive\.google\.com\/(?:open|uc)\?.*id=([a-zA-Z0-9_-]+)/);
-  if (idMatch && idMatch[1]) {
-    return "https://lh3.googleusercontent.com/d/" + idMatch[1];
-  }
-  return url;
-}
-
-function applyConfig(c) {
-  if (c.name) {
-    document.getElementById("dispName").textContent = c.name;
-    document.getElementById("topBrandName").textContent = c.name;
-  }
-  if (c.phone) {
-    document.getElementById("heroCallBtn").href = "tel:" + c.phone;
-    document.getElementById("dockCall").href = "tel:" + c.phone;
-  }
-  if (c.ig) document.getElementById("igLink").href = c.ig;
-  if (c.tt) document.getElementById("ttLink").href = c.tt;
-  if (c.addr1) document.getElementById("dispAddr1").textContent = "📍 " + c.addr1;
-  if (c.addr2) document.getElementById("dispAddr2").textContent = "📍 " + c.addr2;
-
-  if (currentLang === "ar") {
-    if (c.tagline) document.getElementById("dispTagline").textContent = c.tagline;
-    if (c.bio) document.getElementById("dispBio").textContent = c.bio;
-    if (c.cat1_title) document.getElementById("cat1Title").textContent = c.cat1_title;
-    if (c.cat1_desc) document.getElementById("cat1Desc").textContent = c.cat1_desc;
-    if (c.cat2_title) document.getElementById("cat2Title").textContent = c.cat2_title;
-    if (c.cat2_desc) document.getElementById("cat2Desc").textContent = c.cat2_desc;
-    if (c.cat3_title) document.getElementById("cat3Title").textContent = c.cat3_title;
-    if (c.cat3_desc) document.getElementById("cat3Desc").textContent = c.cat3_desc;
-    if (c.cat4_title) document.getElementById("cat4Title").textContent = c.cat4_title;
-    if (c.cat4_desc) document.getElementById("cat4Desc").textContent = c.cat4_desc;
-    if (c.shipping_text) document.getElementById("dispShippingText").textContent = c.shipping_text;
-    if (c.hours1) document.getElementById("dispHours1").textContent = c.hours1;
-    if (c.hours2) document.getElementById("dispHours2").textContent = c.hours2;
-  }
-
-  const logoImg = document.getElementById("customLogoImg");
-  const logoSvg = document.getElementById("logo3dSvg");
-  const resolvedLogo = resolveImageUrl(c.logoUrl);
-  if (resolvedLogo) {
-    logoImg.src = resolvedLogo;
-  } else {
-    logoImg.style.display = "none";
-    logoSvg.style.display = "block";
-  }
-
-  const coverImg = document.getElementById("coverImg");
-  const resolvedCover = resolveImageUrl(c.coverUrl);
-  if (resolvedCover) {
-    coverImg.style.display = "block";
-    coverImg.src = resolvedCover;
-  } else {
-    coverImg.classList.remove("loaded");
-    coverImg.style.display = "none";
-  }
-}
-
+/* =====================================================================
+   GOOGLE SHEETS VERTICAL CSV SYNC
+   ===================================================================== */
 function parseVerticalCsv(csvText) {
   const rows = [];
   let row = [], cell = "", inQuotes = false;
   for (let i = 0; i < csvText.length; i++) {
     const ch = csvText[i];
     if (inQuotes) {
-      if (ch === '"' && csvText[i + 1] === '"') {
-        cell += '"';
-        i++;
-      } else if (ch === '"') {
-        inQuotes = false;
-      } else {
-        cell += ch;
-      }
+      if (ch === '"' && csvText[i + 1] === '"') { cell += '"'; i++; }
+      else if (ch === '"') inQuotes = false;
+      else cell += ch;
     } else {
-      if (ch === '"') {
-        inQuotes = true;
-      } else if (ch === ",") {
-        row.push(cell.trim());
-        cell = "";
-      } else if (ch === "\n" || ch === "\r") {
+      if (ch === '"') inQuotes = true;
+      else if (ch === ",") { row.push(cell.trim()); cell = ""; }
+      else if (ch === "\n" || ch === "\r") {
         if (ch === "\r" && csvText[i + 1] === "\n") i++;
         row.push(cell.trim());
         if (row.some(Boolean)) rows.push(row);
-        row = [];
-        cell = "";
-      } else {
-        cell += ch;
-      }
+        row = []; cell = "";
+      } else cell += ch;
     }
   }
   if (cell.length || row.length) {
@@ -2283,7 +2725,7 @@ function parseVerticalCsv(csvText) {
 
 async function syncFromGoogleSheet() {
   try {
-    const cached = localStorage.getItem("pcf_vip_saffron_v1");
+    const cached = localStorage.getItem("pcf_vip_saffron_v2");
     if (cached) {
       Object.assign(CONFIG, JSON.parse(cached));
       applyConfig(CONFIG);
@@ -2300,16 +2742,169 @@ async function syncFromGoogleSheet() {
     for (let i = 1; i < rows.length; i++) {
       const key = (rows[i][0] || "").trim();
       const val = (rows[i][1] || "").trim();
-      if (key && (val || key === "logoUrl" || key === "coverUrl")) {
+      if (key && key !== "admin_pin" && (val || key === "logoUrl" || key === "coverUrl")) {
         remote[key] = val;
       }
     }
     Object.assign(CONFIG, remote);
-    localStorage.setItem("pcf_vip_saffron_v1", JSON.stringify(CONFIG));
+    try { localStorage.setItem("pcf_vip_saffron_v2", JSON.stringify(CONFIG)); } catch (e) {}
     applyConfig(CONFIG);
-  } catch (e) {}
+  } catch (e) {
+    // Graceful offline fallback
+  }
 }
 
+/* =====================================================================
+   CLIENT ADMIN CMS MODAL (GOOGLE APPS SCRIPT POST)
+   ===================================================================== */
+function openAdminModal() {
+  document.getElementById("adminError").style.display = "none";
+  pendingUpload = null;
+  document.getElementById("logoUpHint").textContent = "اختر صورة";
+  document.getElementById("coverUpHint").textContent = "اختر صورة";
+
+  if (adminPinSession) {
+    fillAdminForm();
+    document.getElementById("adminPinForm").style.display = "none";
+    document.getElementById("adminEditForm").style.display = "block";
+  } else {
+    document.getElementById("pinInput").value = "";
+    document.getElementById("adminPinForm").style.display = "block";
+    document.getElementById("adminEditForm").style.display = "none";
+  }
+  openModal("adminModal");
+}
+
+function showAdminError(msg) {
+  const el = document.getElementById("adminError");
+  el.textContent = msg;
+  el.style.display = "block";
+}
+
+function fillAdminForm() {
+  document.getElementById("edName").value = CONFIG.name || "Prestige Caftan Fes";
+  document.getElementById("edTagline").value = CONFIG.tagline || I18N.ar.tagline;
+  document.getElementById("edBio").value = CONFIG.bio || I18N.ar.bio;
+  document.getElementById("edPhone").value = CONFIG.phone || "+212602617073";
+  document.getElementById("edAddr1").value = CONFIG.addr1 || "";
+  document.getElementById("edHours1").value = CONFIG.hours1 || "";
+  document.getElementById("edAddr2").value = CONFIG.addr2 || "";
+  document.getElementById("edHours2").value = CONFIG.hours2 || "";
+  document.getElementById("edShipping").value = CONFIG.shipping_text || I18N.ar.shipping_text;
+  document.getElementById("edNewPin").value = "";
+}
+
+function unlockAdmin(e) {
+  e.preventDefault();
+  const pin = document.getElementById("pinInput").value.trim();
+  if (pin.length < 4) {
+    showAdminError("يرجى إدخال الرمز السري (4 أرقام على الأقل).");
+    return;
+  }
+  adminPinSession = pin;
+  document.getElementById("adminError").style.display = "none";
+  fillAdminForm();
+  document.getElementById("adminPinForm").style.display = "none";
+  document.getElementById("adminEditForm").style.display = "block";
+}
+
+function prepareUploadImage(input, imageField, hintId) {
+  const file = input.files && input.files[0];
+  if (!file) return;
+  const hint = document.getElementById(hintId);
+  hint.textContent = "جاري المعالجة...";
+
+  const reader = new FileReader();
+  reader.onload = function (ev) {
+    const img = new Image();
+    img.onload = function () {
+      const maxDim = imageField === "logoUrl" ? 640 : 1280;
+      let w = img.width, h = img.height;
+      if (w > maxDim || h > maxDim) {
+        const ratio = Math.min(maxDim / w, maxDim / h);
+        w = Math.round(w * ratio);
+        h = Math.round(h * ratio);
+      }
+      const canvas = document.createElement("canvas");
+      canvas.width = w;
+      canvas.height = h;
+      canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+      const base64 = canvas.toDataURL("image/jpeg", 0.85);
+
+      pendingUpload = {
+        imageField: imageField,
+        imageBase64: base64,
+        mimeType: "image/jpeg",
+        fileName: imageField + "_" + Date.now() + ".jpg"
+      };
+      hint.textContent = "✓ جاهزة للرفع";
+    };
+    img.src = ev.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+async function saveAdminUpdates(e) {
+  e.preventDefault();
+  const btn = document.getElementById("saveAdminBtn");
+  btn.disabled = true;
+  btn.textContent = "جاري الحفظ في السحابة...";
+  document.getElementById("adminError").style.display = "none";
+
+  const phoneVal = document.getElementById("edPhone").value.trim();
+  const updates = {
+    name: document.getElementById("edName").value.trim(),
+    tagline: document.getElementById("edTagline").value.trim(),
+    bio: document.getElementById("edBio").value.trim(),
+    phone: phoneVal,
+    wa: phoneVal.replace(/[^\d]/g, ""),
+    addr1: document.getElementById("edAddr1").value.trim(),
+    hours1: document.getElementById("edHours1").value.trim(),
+    addr2: document.getElementById("edAddr2").value.trim(),
+    hours2: document.getElementById("edHours2").value.trim(),
+    shipping_text: document.getElementById("edShipping").value.trim()
+  };
+
+  const newPin = document.getElementById("edNewPin").value.trim();
+  const payload = { pin: adminPinSession, updates: updates };
+  if (newPin.length >= 4) payload.newPin = newPin;
+  if (pendingUpload) Object.assign(payload, pendingUpload);
+
+  try {
+    const res = await fetch(APPS_SCRIPT_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+    const result = await res.json();
+
+    if (!result.ok) {
+      showAdminError(result.error || "الرمز السري غير صحيح");
+      if ((result.error || "").includes("الرمز")) {
+        adminPinSession = "";
+        document.getElementById("adminPinForm").style.display = "block";
+        document.getElementById("adminEditForm").style.display = "none";
+      }
+    } else {
+      Object.assign(CONFIG, updates, result.updates || {});
+      if (newPin.length >= 4) adminPinSession = newPin;
+      pendingUpload = null;
+      try { localStorage.setItem("pcf_vip_saffron_v2", JSON.stringify(CONFIG)); } catch (err) {}
+      applyConfig(CONFIG);
+      closeModal("adminModal");
+      showToast(I18N[currentLang].toast_saved);
+    }
+  } catch (err) {
+    showAdminError("تعذر الاتصال بالخادم، تأكد من الإنترنت وحاول مجدداً.");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "حفظ التعديلات في Google Sheets ✓";
+  }
+}
+
+/* =====================================================================
+   INITIALIZATION
+   ===================================================================== */
 document.addEventListener("keydown", e => {
   if (e.key === "Escape") {
     document.querySelectorAll(".modal-bg.open").forEach(m => m.classList.remove("open"));
@@ -2326,8 +2921,14 @@ document.getElementById("qrImg").src =
   "https://api.qrserver.com/v1/create-qr-code/?size=200x200&color=231912&bgcolor=FFFFFF&data=" +
   encodeURIComponent(CONFIG.url);
 
+detectLocalLuxuryBg();
 setLanguage("ar");
 syncFromGoogleSheet();
+
+// Open Admin CMS automatically if ?admin=1 is present in URL
+if (new URLSearchParams(window.location.search).get("admin") === "1") {
+  setTimeout(openAdminModal, 350);
+}
 </script>
 </body>
 </html>
